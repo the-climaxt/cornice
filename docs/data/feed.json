@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-11-30T22:37:12.563Z",
-  "today": "2026-11-30",
+  "generatedAt": "2026-12-02T06:55:53.202Z",
+  "today": "2026-12-01",
   "resorts": [
     {
       "id": "winter-park",
@@ -19,7 +19,7 @@
         "closingDay": null
       },
       "status": "stale",
-      "updatedAt": "2026-11-30T22:36:49.341Z",
+      "updatedAt": "2026-12-02T06:55:24.966Z",
       "lastGoodAt": "2026-08-09T04:55:44.126Z",
       "eventCount": 25
     },
@@ -40,8 +40,8 @@
         "closingDay": null
       },
       "status": "ok",
-      "updatedAt": "2026-11-30T22:36:50.412Z",
-      "lastGoodAt": "2026-11-30T22:36:50.412Z",
+      "updatedAt": "2026-12-02T06:55:25.281Z",
+      "lastGoodAt": "2026-12-02T06:55:25.281Z",
       "eventCount": 34
     },
     {
@@ -61,8 +61,8 @@
         "closingDay": null
       },
       "status": "ok",
-      "updatedAt": "2026-11-30T22:36:55.143Z",
-      "lastGoodAt": "2026-11-30T22:36:55.143Z",
+      "updatedAt": "2026-12-02T06:55:30.540Z",
+      "lastGoodAt": "2026-12-02T06:55:30.540Z",
       "eventCount": 30
     },
     {
@@ -82,8 +82,8 @@
         "closingDay": null
       },
       "status": "ok",
-      "updatedAt": "2026-11-30T22:36:55.717Z",
-      "lastGoodAt": "2026-11-30T22:36:55.717Z",
+      "updatedAt": "2026-12-02T06:55:31.077Z",
+      "lastGoodAt": "2026-12-02T06:55:31.077Z",
       "eventCount": 4
     },
     {
@@ -103,7 +103,7 @@
         "closingDay": null
       },
       "status": "pending",
-      "updatedAt": "2026-11-30T22:37:12.561Z",
+      "updatedAt": "2026-12-02T06:55:53.200Z",
       "lastGoodAt": null,
       "eventCount": 0
     }
@@ -1815,7 +1815,7 @@
       "venue": "",
       "source": "resort",
       "categories": [],
-      "url": "https://www.arapahoebasin.com/event/easter/",
+      "url": "https://www.arapahoebasin.com/event/easter-at-arapahoe-basin/",
       "imageUrl": "",
       "recurrence": null
     },
