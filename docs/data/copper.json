@@ -1,9 +1,9 @@
 {
   "resort": "copper",
   "name": "Copper Mountain",
-  "updatedAt": "2026-12-02T06:55:25.281Z",
+  "updatedAt": "2026-12-03T11:36:13.866Z",
   "status": "ok",
-  "lastGoodAt": "2026-12-02T06:55:25.281Z",
+  "lastGoodAt": "2026-12-03T11:36:13.866Z",
   "lastError": null,
   "ops": {
     "openingDay": null,
@@ -613,46 +613,6 @@
       "recurrence": null
     },
     {
-      "id": "55fcba0dbc5bb054",
-      "resortId": "copper",
-      "title": "Copper Live presented by Play Forever Foundation and Odell Brewing Co.",
-      "description": "Our flagship free live music series presented by Play Forever Foundation & Odell Brewing Co.",
-      "start": "2027-04-10",
-      "end": "2027-04-10",
-      "days": [
-        "2027-04-10"
-      ],
-      "allDay": false,
-      "timeText": "2:30pm - 4:00pm",
-      "locationType": "on-mountain",
-      "venue": "Copper Mountain",
-      "source": "resort",
-      "categories": [],
-      "url": "https://www.coppercolorado.com/events-activities/events-calendar/copper-live-apr10/",
-      "imageUrl": "",
-      "recurrence": null
-    },
-    {
-      "id": "55fcba0dbc5bb054",
-      "resortId": "copper",
-      "title": "Copper Live presented by Play Forever Foundation and Odell Brewing Co.",
-      "description": "Our flagship free live music series presented by Play Forever Foundation & Odell Brewing Co.",
-      "start": "2027-04-10",
-      "end": "2027-04-10",
-      "days": [
-        "2027-04-10"
-      ],
-      "allDay": false,
-      "timeText": "2:30pm - 4:00pm",
-      "locationType": "on-mountain",
-      "venue": "Copper Mountain",
-      "source": "resort",
-      "categories": [],
-      "url": "https://www.coppercolorado.com/events-activities/events-calendar/copper-live-apr10/",
-      "imageUrl": "",
-      "recurrence": null
-    },
-    {
       "id": "c711e3fad4351c7d",
       "resortId": "copper",
       "title": "Uphill Race Series presented by Mammut | Challenge 3 - The Grind Finale",
@@ -669,6 +629,46 @@
       "source": "resort",
       "categories": [],
       "url": "https://www.coppercolorado.com/events-activities/events-calendar/uphill-race-series-april/",
+      "imageUrl": "",
+      "recurrence": null
+    },
+    {
+      "id": "2e0d9a5835fb3b75",
+      "resortId": "copper",
+      "title": "Copper Live presented by Play Forever Foundation and Odell Brewing Co.",
+      "description": "Our flagship free live music series presented by Play Forever Foundation & Odell Brewing Co.",
+      "start": "2027-04-17",
+      "end": "2027-04-17",
+      "days": [
+        "2027-04-17"
+      ],
+      "allDay": false,
+      "timeText": "2:30pm - 4:00pm",
+      "locationType": "on-mountain",
+      "venue": "Copper Mountain",
+      "source": "resort",
+      "categories": [],
+      "url": "https://www.coppercolorado.com/events-activities/events-calendar/copper-live-apr10/",
+      "imageUrl": "",
+      "recurrence": null
+    },
+    {
+      "id": "2e0d9a5835fb3b75",
+      "resortId": "copper",
+      "title": "Copper Live presented by Play Forever Foundation and Odell Brewing Co.",
+      "description": "Our flagship free live music series presented by Play Forever Foundation & Odell Brewing Co.",
+      "start": "2027-04-17",
+      "end": "2027-04-17",
+      "days": [
+        "2027-04-17"
+      ],
+      "allDay": false,
+      "timeText": "2:30pm - 4:00pm",
+      "locationType": "on-mountain",
+      "venue": "Copper Mountain",
+      "source": "resort",
+      "categories": [],
+      "url": "https://www.coppercolorado.com/events-activities/events-calendar/copper-live-apr10/",
       "imageUrl": "",
       "recurrence": null
     },

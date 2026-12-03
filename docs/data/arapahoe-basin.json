@@ -1,9 +1,9 @@
 {
   "resort": "arapahoe-basin",
   "name": "Arapahoe Basin",
-  "updatedAt": "2026-12-02T06:55:30.540Z",
+  "updatedAt": "2026-12-03T11:36:16.252Z",
   "status": "ok",
-  "lastGoodAt": "2026-12-02T06:55:30.540Z",
+  "lastGoodAt": "2026-12-03T11:36:16.252Z",
   "lastError": null,
   "ops": {
     "openingDay": null,
@@ -53,9 +53,9 @@
       "recurrence": null
     },
     {
-      "id": "9bbbd56b9c552b45",
+      "id": "b3afd1ceb9cfb553",
       "resortId": "arapahoe-basin",
-      "title": "80th Anniversary Dinner",
+      "title": "80th Anniversary Dinner - SOLD OUT",
       "description": "",
       "start": "2026-12-05",
       "end": "2026-12-05",
@@ -370,7 +370,7 @@
       "venue": "",
       "source": "resort",
       "categories": [],
-      "url": "https://www.arapahoebasin.com/event/backcounrty/",
+      "url": "https://www.arapahoebasin.com/event/backcountry-basecamp-2027/",
       "imageUrl": "",
       "recurrence": null
     },
