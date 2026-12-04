@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-03T11:36:24.136Z",
-  "today": "2026-12-03",
+  "generatedAt": "2026-12-04T17:59:32.598Z",
+  "today": "2026-12-04",
   "resorts": [
     {
       "id": "winter-park",
@@ -19,7 +19,7 @@
         "closingDay": null
       },
       "status": "stale",
-      "updatedAt": "2026-12-03T11:36:13.559Z",
+      "updatedAt": "2026-12-04T17:59:03.658Z",
       "lastGoodAt": "2026-08-09T04:55:44.126Z",
       "eventCount": 25
     },
@@ -40,9 +40,9 @@
         "closingDay": null
       },
       "status": "ok",
-      "updatedAt": "2026-12-03T11:36:13.866Z",
-      "lastGoodAt": "2026-12-03T11:36:13.866Z",
-      "eventCount": 34
+      "updatedAt": "2026-12-04T17:59:04.857Z",
+      "lastGoodAt": "2026-12-04T17:59:04.857Z",
+      "eventCount": 32
     },
     {
       "id": "arapahoe-basin",
@@ -61,8 +61,8 @@
         "closingDay": null
       },
       "status": "ok",
-      "updatedAt": "2026-12-03T11:36:16.252Z",
-      "lastGoodAt": "2026-12-03T11:36:16.252Z",
+      "updatedAt": "2026-12-04T17:59:08.748Z",
+      "lastGoodAt": "2026-12-04T17:59:08.748Z",
       "eventCount": 30
     },
     {
@@ -82,8 +82,8 @@
         "closingDay": null
       },
       "status": "ok",
-      "updatedAt": "2026-12-03T11:36:16.596Z",
-      "lastGoodAt": "2026-12-03T11:36:16.596Z",
+      "updatedAt": "2026-12-04T17:59:09.364Z",
+      "lastGoodAt": "2026-12-04T17:59:09.364Z",
       "eventCount": 6
     },
     {
@@ -103,7 +103,7 @@
         "closingDay": null
       },
       "status": "pending",
-      "updatedAt": "2026-12-03T11:36:24.134Z",
+      "updatedAt": "2026-12-04T17:59:32.597Z",
       "lastGoodAt": null,
       "eventCount": 0
     }
@@ -672,26 +672,6 @@
       "recurrence": "Special Event"
     },
     {
-      "id": "8df06c6660128a86",
-      "resortId": "copper",
-      "title": "Thanksgiving Buffet at JJ's Rocky Mountain Tavern",
-      "description": "Join us for a delicious Thanksgiving dinner buffet at JJ's!",
-      "start": "2026-11-26",
-      "end": "2026-11-26",
-      "days": [
-        "2026-11-26"
-      ],
-      "allDay": false,
-      "timeText": "5:00 - 9:00 PM",
-      "locationType": "on-mountain",
-      "venue": "Copper Mountain",
-      "source": "resort",
-      "categories": [],
-      "url": "https://www.coppercolorado.com/events-activities/events-calendar/thanksgiving-buffet-2026/",
-      "imageUrl": "",
-      "recurrence": null
-    },
-    {
       "id": "3aff68f8d5883720",
       "resortId": "copper",
       "title": "Stifel Copper Cup presented by U.S. Army",
@@ -912,26 +892,6 @@
       "source": "resort",
       "categories": [],
       "url": "https://www.eldora.com/activities-amenities/events/all-events/Un-Invitational2026/",
-      "imageUrl": "",
-      "recurrence": null
-    },
-    {
-      "id": "dc61ecd4cbfc6589",
-      "resortId": "copper",
-      "title": "USASA Rocky Mountain Series Halfpipe",
-      "description": "Watch USASA athletes from the Rocky Mountain Series take to the 22' superpipe.",
-      "start": "2026-12-13",
-      "end": "2026-12-13",
-      "days": [
-        "2026-12-13"
-      ],
-      "allDay": true,
-      "timeText": "",
-      "locationType": "on-mountain",
-      "venue": "Copper Mountain",
-      "source": "resort",
-      "categories": [],
-      "url": "https://www.coppercolorado.com/events-activities/events-calendar/RMS-halfpipe/",
       "imageUrl": "",
       "recurrence": null
     },
