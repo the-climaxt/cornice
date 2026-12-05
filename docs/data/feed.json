@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-04T17:59:32.598Z",
-  "today": "2026-12-04",
+  "generatedAt": "2026-12-05T18:00:12.937Z",
+  "today": "2026-12-05",
   "resorts": [
     {
       "id": "winter-park",
@@ -19,7 +19,7 @@
         "closingDay": null
       },
       "status": "stale",
-      "updatedAt": "2026-12-04T17:59:03.658Z",
+      "updatedAt": "2026-12-05T17:59:54.633Z",
       "lastGoodAt": "2026-08-09T04:55:44.126Z",
       "eventCount": 25
     },
@@ -40,8 +40,8 @@
         "closingDay": null
       },
       "status": "ok",
-      "updatedAt": "2026-12-04T17:59:04.857Z",
-      "lastGoodAt": "2026-12-04T17:59:04.857Z",
+      "updatedAt": "2026-12-05T17:59:55.052Z",
+      "lastGoodAt": "2026-12-05T17:59:55.052Z",
       "eventCount": 32
     },
     {
@@ -61,9 +61,9 @@
         "closingDay": null
       },
       "status": "ok",
-      "updatedAt": "2026-12-04T17:59:08.748Z",
-      "lastGoodAt": "2026-12-04T17:59:08.748Z",
-      "eventCount": 30
+      "updatedAt": "2026-12-05T17:59:58.561Z",
+      "lastGoodAt": "2026-12-05T17:59:58.561Z",
+      "eventCount": 29
     },
     {
       "id": "eldora",
@@ -82,9 +82,9 @@
         "closingDay": null
       },
       "status": "ok",
-      "updatedAt": "2026-12-04T17:59:09.364Z",
-      "lastGoodAt": "2026-12-04T17:59:09.364Z",
-      "eventCount": 6
+      "updatedAt": "2026-12-05T17:59:58.995Z",
+      "lastGoodAt": "2026-12-05T17:59:58.995Z",
+      "eventCount": 8
     },
     {
       "id": "steamboat",
@@ -103,7 +103,7 @@
         "closingDay": null
       },
       "status": "pending",
-      "updatedAt": "2026-12-04T17:59:32.597Z",
+      "updatedAt": "2026-12-05T18:00:12.936Z",
       "lastGoodAt": null,
       "eventCount": 0
     }
@@ -735,26 +735,6 @@
       "recurrence": null
     },
     {
-      "id": "632535df28f40596",
-      "resortId": "arapahoe-basin",
-      "title": "Uphill & Chill - Breakfast presented by smartwool",
-      "description": "",
-      "start": "2026-12-04",
-      "end": "2026-12-04",
-      "days": [
-        "2026-12-04"
-      ],
-      "allDay": true,
-      "timeText": "",
-      "locationType": "on-mountain",
-      "venue": "",
-      "source": "resort",
-      "categories": [],
-      "url": "https://www.arapahoebasin.com/event/uphill-and-chill-breakfast-2/",
-      "imageUrl": "",
-      "recurrence": null
-    },
-    {
       "id": "b3afd1ceb9cfb553",
       "resortId": "arapahoe-basin",
       "title": "80th Anniversary Dinner - SOLD OUT",
@@ -875,6 +855,26 @@
       "recurrence": null
     },
     {
+      "id": "9f4fd26431150ad5",
+      "resortId": "eldora",
+      "title": "Eldora Coworking Collective",
+      "description": "Ski/ride and work from the mountain",
+      "start": "2026-12-10",
+      "end": "2026-12-10",
+      "days": [
+        "2026-12-10"
+      ],
+      "allDay": true,
+      "timeText": "",
+      "locationType": "on-mountain",
+      "venue": "Eldora Mountain - West Wing",
+      "source": "resort",
+      "categories": [],
+      "url": "https://www.eldora.com/activities-amenities/events/all-events/work-from-eldora-121026/",
+      "imageUrl": "",
+      "recurrence": null
+    },
+    {
       "id": "ee16f351257b04d5",
       "resortId": "eldora",
       "title": "Un-Invitational 2026",
@@ -915,6 +915,26 @@
       "source": "resort",
       "categories": [],
       "url": "https://www.coppercolorado.com/events-activities/events-calendar/grand-prix/",
+      "imageUrl": "",
+      "recurrence": null
+    },
+    {
+      "id": "8394bee37c58c487",
+      "resortId": "eldora",
+      "title": "Eldora Coworking Collective",
+      "description": "Ski/ride and work from the mountain",
+      "start": "2026-12-17",
+      "end": "2026-12-17",
+      "days": [
+        "2026-12-17"
+      ],
+      "allDay": true,
+      "timeText": "",
+      "locationType": "on-mountain",
+      "venue": "Eldora Mountain - West Wing",
+      "source": "resort",
+      "categories": [],
+      "url": "https://www.eldora.com/activities-amenities/events/all-events/work-from-eldora-121726/",
       "imageUrl": "",
       "recurrence": null
     },

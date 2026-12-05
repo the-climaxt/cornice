@@ -1,9 +1,9 @@
 {
   "resort": "eldora",
   "name": "Eldora",
-  "updatedAt": "2026-12-04T17:59:09.364Z",
+  "updatedAt": "2026-12-05T17:59:58.995Z",
   "status": "ok",
-  "lastGoodAt": "2026-12-04T17:59:09.364Z",
+  "lastGoodAt": "2026-12-05T17:59:58.995Z",
   "lastError": null,
   "ops": {
     "openingDay": null,
@@ -31,6 +31,26 @@
       "recurrence": null
     },
     {
+      "id": "9f4fd26431150ad5",
+      "resortId": "eldora",
+      "title": "Eldora Coworking Collective",
+      "description": "Ski/ride and work from the mountain",
+      "start": "2026-12-10",
+      "end": "2026-12-10",
+      "days": [
+        "2026-12-10"
+      ],
+      "allDay": true,
+      "timeText": "",
+      "locationType": "on-mountain",
+      "venue": "Eldora Mountain - West Wing",
+      "source": "resort",
+      "categories": [],
+      "url": "https://www.eldora.com/activities-amenities/events/all-events/work-from-eldora-121026/",
+      "imageUrl": "",
+      "recurrence": null
+    },
+    {
       "id": "ee16f351257b04d5",
       "resortId": "eldora",
       "title": "Un-Invitational 2026",
@@ -48,6 +68,26 @@
       "source": "resort",
       "categories": [],
       "url": "https://www.eldora.com/activities-amenities/events/all-events/Un-Invitational2026/",
+      "imageUrl": "",
+      "recurrence": null
+    },
+    {
+      "id": "8394bee37c58c487",
+      "resortId": "eldora",
+      "title": "Eldora Coworking Collective",
+      "description": "Ski/ride and work from the mountain",
+      "start": "2026-12-17",
+      "end": "2026-12-17",
+      "days": [
+        "2026-12-17"
+      ],
+      "allDay": true,
+      "timeText": "",
+      "locationType": "on-mountain",
+      "venue": "Eldora Mountain - West Wing",
+      "source": "resort",
+      "categories": [],
+      "url": "https://www.eldora.com/activities-amenities/events/all-events/work-from-eldora-121726/",
       "imageUrl": "",
       "recurrence": null
     },
