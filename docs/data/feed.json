@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-05T18:00:12.937Z",
-  "today": "2026-12-05",
+  "generatedAt": "2026-12-06T17:53:20.984Z",
+  "today": "2026-12-06",
   "resorts": [
     {
       "id": "winter-park",
@@ -19,7 +19,7 @@
         "closingDay": null
       },
       "status": "stale",
-      "updatedAt": "2026-12-05T17:59:54.633Z",
+      "updatedAt": "2026-12-06T17:52:59.211Z",
       "lastGoodAt": "2026-08-09T04:55:44.126Z",
       "eventCount": 25
     },
@@ -40,9 +40,9 @@
         "closingDay": null
       },
       "status": "ok",
-      "updatedAt": "2026-12-05T17:59:55.052Z",
-      "lastGoodAt": "2026-12-05T17:59:55.052Z",
-      "eventCount": 32
+      "updatedAt": "2026-12-06T17:52:59.488Z",
+      "lastGoodAt": "2026-12-06T17:52:59.488Z",
+      "eventCount": 31
     },
     {
       "id": "arapahoe-basin",
@@ -61,9 +61,9 @@
         "closingDay": null
       },
       "status": "ok",
-      "updatedAt": "2026-12-05T17:59:58.561Z",
-      "lastGoodAt": "2026-12-05T17:59:58.561Z",
-      "eventCount": 29
+      "updatedAt": "2026-12-06T17:53:04.242Z",
+      "lastGoodAt": "2026-12-06T17:53:04.242Z",
+      "eventCount": 28
     },
     {
       "id": "eldora",
@@ -82,8 +82,8 @@
         "closingDay": null
       },
       "status": "ok",
-      "updatedAt": "2026-12-05T17:59:58.995Z",
-      "lastGoodAt": "2026-12-05T17:59:58.995Z",
+      "updatedAt": "2026-12-06T17:53:05.200Z",
+      "lastGoodAt": "2026-12-06T17:53:05.200Z",
       "eventCount": 8
     },
     {
@@ -103,7 +103,7 @@
         "closingDay": null
       },
       "status": "pending",
-      "updatedAt": "2026-12-05T18:00:12.936Z",
+      "updatedAt": "2026-12-06T17:53:20.983Z",
       "lastGoodAt": null,
       "eventCount": 0
     }
@@ -679,7 +679,6 @@
       "start": "2026-11-28",
       "end": "2026-11-29",
       "days": [
-        "2026-11-28",
         "2026-11-29"
       ],
       "allDay": true,
@@ -689,26 +688,6 @@
       "source": "resort",
       "categories": [],
       "url": "https://www.coppercolorado.com/events-activities/events-calendar/stifel-copper-cup/",
-      "imageUrl": "",
-      "recurrence": null
-    },
-    {
-      "id": "d9b977d0f84907a1",
-      "resortId": "copper",
-      "title": "World Cup Sip + Shop",
-      "description": "Celebrate the excitement of World Cup ski racing at Copper while enjoying complimentary food and drinks.",
-      "start": "2026-11-28",
-      "end": "2026-11-28",
-      "days": [
-        "2026-11-28"
-      ],
-      "allDay": false,
-      "timeText": "3:00 - 5:00 PM",
-      "locationType": "village",
-      "venue": "Center Village",
-      "source": "resort",
-      "categories": [],
-      "url": "https://www.coppercolorado.com/events-activities/events-calendar/world-cup-sip-shop/",
       "imageUrl": "",
       "recurrence": null
     },
@@ -731,26 +710,6 @@
       "source": "resort",
       "categories": [],
       "url": "https://www.arapahoebasin.com/event/80th-weekend/",
-      "imageUrl": "",
-      "recurrence": null
-    },
-    {
-      "id": "b3afd1ceb9cfb553",
-      "resortId": "arapahoe-basin",
-      "title": "80th Anniversary Dinner - SOLD OUT",
-      "description": "",
-      "start": "2026-12-05",
-      "end": "2026-12-05",
-      "days": [
-        "2026-12-05"
-      ],
-      "allDay": true,
-      "timeText": "",
-      "locationType": "on-mountain",
-      "venue": "",
-      "source": "resort",
-      "categories": [],
-      "url": "https://www.arapahoebasin.com/event/80th-dinner/",
       "imageUrl": "",
       "recurrence": null
     },
@@ -815,26 +774,6 @@
       "recurrence": null
     },
     {
-      "id": "2cf66c06a6d175ec",
-      "resortId": "arapahoe-basin",
-      "title": "80th Anniversary Lift Takeover Lenawee",
-      "description": "",
-      "start": "2026-12-06",
-      "end": "2026-12-06",
-      "days": [
-        "2026-12-06"
-      ],
-      "allDay": true,
-      "timeText": "",
-      "locationType": "on-mountain",
-      "venue": "",
-      "source": "resort",
-      "categories": [],
-      "url": "https://www.arapahoebasin.com/event/lift-takeover-lenawee/",
-      "imageUrl": "",
-      "recurrence": null
-    },
-    {
       "id": "e7323120186362dc",
       "resortId": "arapahoe-basin",
       "title": "Rise N' Shine Rando Series #3 presented by Mammut",
@@ -892,6 +831,26 @@
       "source": "resort",
       "categories": [],
       "url": "https://www.eldora.com/activities-amenities/events/all-events/Un-Invitational2026/",
+      "imageUrl": "",
+      "recurrence": null
+    },
+    {
+      "id": "e5e6f9314e59c27a",
+      "resortId": "arapahoe-basin",
+      "title": "80th Anniversary Lift Takeover Lenawee",
+      "description": "",
+      "start": "2026-12-13",
+      "end": "2026-12-13",
+      "days": [
+        "2026-12-13"
+      ],
+      "allDay": true,
+      "timeText": "",
+      "locationType": "on-mountain",
+      "venue": "",
+      "source": "resort",
+      "categories": [],
+      "url": "https://www.arapahoebasin.com/event/lift-takeover-lenawee/",
       "imageUrl": "",
       "recurrence": null
     },
@@ -1855,7 +1814,7 @@
       "venue": "",
       "source": "resort",
       "categories": [],
-      "url": "https://www.arapahoebasin.com/event/lift-takeover-East-Wall-/",
+      "url": "https://www.arapahoebasin.com/event/lift-takeover-east-wall-/",
       "imageUrl": "",
       "recurrence": null
     },
