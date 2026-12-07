@@ -1,35 +1,15 @@
 {
   "resort": "copper",
   "name": "Copper Mountain",
-  "updatedAt": "2026-12-06T17:52:59.488Z",
+  "updatedAt": "2026-12-07T22:52:36.618Z",
   "status": "ok",
-  "lastGoodAt": "2026-12-06T17:52:59.488Z",
+  "lastGoodAt": "2026-12-07T22:52:36.618Z",
   "lastError": null,
   "ops": {
     "openingDay": null,
     "closingDay": null
   },
   "events": [
-    {
-      "id": "3aff68f8d5883720",
-      "resortId": "copper",
-      "title": "Stifel Copper Cup presented by U.S. Army",
-      "description": "The world’s top men's alpine skiers will race in an Audi FIS World Cup event at The Athlete's Mountain.",
-      "start": "2026-11-28",
-      "end": "2026-11-29",
-      "days": [
-        "2026-11-29"
-      ],
-      "allDay": true,
-      "timeText": "",
-      "locationType": "on-mountain",
-      "venue": "Copper Mountain",
-      "source": "resort",
-      "categories": [],
-      "url": "https://www.coppercolorado.com/events-activities/events-calendar/stifel-copper-cup/",
-      "imageUrl": "",
-      "recurrence": null
-    },
     {
       "id": "83ec546cb63b2fba",
       "resortId": "copper",
@@ -74,7 +54,7 @@
       "id": "9c6ef91bba76c55f",
       "resortId": "copper",
       "title": "Toyota U.S. Grand Prix",
-      "description": "The world's best athletes debut their latest tricks at the second North American halfpipe event of the season.",
+      "description": "The world's best athletes debut their latest tricks at the first North American halfpipe event of the season.",
       "start": "2026-12-17",
       "end": "2026-12-20",
       "days": [
