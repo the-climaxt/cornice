@@ -1,35 +1,15 @@
 {
   "resort": "arapahoe-basin",
   "name": "Arapahoe Basin",
-  "updatedAt": "2026-12-08T21:22:46.366Z",
+  "updatedAt": "2026-12-10T00:05:28.728Z",
   "status": "ok",
-  "lastGoodAt": "2026-12-08T21:22:46.366Z",
+  "lastGoodAt": "2026-12-10T00:05:28.728Z",
   "lastError": null,
   "ops": {
     "openingDay": null,
     "closingDay": null
   },
   "events": [
-    {
-      "id": "e7323120186362dc",
-      "resortId": "arapahoe-basin",
-      "title": "Rise N' Shine Rando Series #3 presented by Mammut",
-      "description": "",
-      "start": "2026-12-08",
-      "end": "2026-12-08",
-      "days": [
-        "2026-12-08"
-      ],
-      "allDay": true,
-      "timeText": "",
-      "locationType": "on-mountain",
-      "venue": "",
-      "source": "resort",
-      "categories": [],
-      "url": "https://www.arapahoebasin.com/event/rise-n-shine-rando-3/",
-      "imageUrl": "",
-      "recurrence": null
-    },
     {
       "id": "e5e6f9314e59c27a",
       "resortId": "arapahoe-basin",

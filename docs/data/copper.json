@@ -1,9 +1,9 @@
 {
   "resort": "copper",
   "name": "Copper Mountain",
-  "updatedAt": "2026-12-08T21:22:40.286Z",
+  "updatedAt": "2026-12-10T00:05:21.721Z",
   "status": "ok",
-  "lastGoodAt": "2026-12-08T21:22:40.286Z",
+  "lastGoodAt": "2026-12-10T00:05:21.721Z",
   "lastError": null,
   "ops": {
     "openingDay": null,
