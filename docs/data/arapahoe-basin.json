@@ -1,9 +1,9 @@
 {
   "resort": "arapahoe-basin",
   "name": "Arapahoe Basin",
-  "updatedAt": "2026-12-12T02:28:52.001Z",
+  "updatedAt": "2026-12-13T01:10:50.830Z",
   "status": "ok",
-  "lastGoodAt": "2026-12-12T02:28:52.001Z",
+  "lastGoodAt": "2026-12-13T01:10:50.830Z",
   "lastError": null,
   "ops": {
     "openingDay": null,
