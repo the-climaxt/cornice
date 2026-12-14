@@ -1,55 +1,15 @@
 {
   "resort": "copper",
   "name": "Copper Mountain",
-  "updatedAt": "2026-12-13T01:10:45.961Z",
+  "updatedAt": "2026-12-14T00:54:54.835Z",
   "status": "ok",
-  "lastGoodAt": "2026-12-13T01:10:45.961Z",
+  "lastGoodAt": "2026-12-14T00:54:54.835Z",
   "lastError": null,
   "ops": {
     "openingDay": null,
     "closingDay": null
   },
   "events": [
-    {
-      "id": "83ec546cb63b2fba",
-      "resortId": "copper",
-      "title": "Jib Jam presented by YETI",
-      "description": "No bibs. No judges. Just good times.",
-      "start": "2026-12-05",
-      "end": "2026-12-05",
-      "days": [
-        "2026-12-05"
-      ],
-      "allDay": false,
-      "timeText": "12:00 - 2:00 PM",
-      "locationType": "on-mountain",
-      "venue": "Hike Park",
-      "source": "resort",
-      "categories": [],
-      "url": "https://www.coppercolorado.com/events-activities/events-calendar/jib-jam-dec/",
-      "imageUrl": "",
-      "recurrence": null
-    },
-    {
-      "id": "2593b64f224d5d52",
-      "resortId": "copper",
-      "title": "Snowsation",
-      "description": "Dance for snow with great music, games, and more!",
-      "start": "2026-12-05",
-      "end": "2026-12-05",
-      "days": [
-        "2026-12-05"
-      ],
-      "allDay": true,
-      "timeText": "",
-      "locationType": "village",
-      "venue": "Eagle's Landing, Center Village",
-      "source": "resort",
-      "categories": [],
-      "url": "https://www.coppercolorado.com/events-activities/events-calendar/snowsation/",
-      "imageUrl": "",
-      "recurrence": null
-    },
     {
       "id": "9c6ef91bba76c55f",
       "resortId": "copper",

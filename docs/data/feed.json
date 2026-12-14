@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-13T01:11:06.853Z",
-  "today": "2026-12-12",
+  "generatedAt": "2026-12-14T00:55:24.191Z",
+  "today": "2026-12-13",
   "resorts": [
     {
       "id": "winter-park",
@@ -19,7 +19,7 @@
         "closingDay": null
       },
       "status": "stale",
-      "updatedAt": "2026-12-13T01:10:45.638Z",
+      "updatedAt": "2026-12-14T00:54:54.584Z",
       "lastGoodAt": "2026-08-09T04:55:44.126Z",
       "eventCount": 25
     },
@@ -40,9 +40,9 @@
         "closingDay": null
       },
       "status": "ok",
-      "updatedAt": "2026-12-13T01:10:45.961Z",
-      "lastGoodAt": "2026-12-13T01:10:45.961Z",
-      "eventCount": 30
+      "updatedAt": "2026-12-14T00:54:54.835Z",
+      "lastGoodAt": "2026-12-14T00:54:54.835Z",
+      "eventCount": 28
     },
     {
       "id": "arapahoe-basin",
@@ -61,8 +61,8 @@
         "closingDay": null
       },
       "status": "ok",
-      "updatedAt": "2026-12-13T01:10:50.830Z",
-      "lastGoodAt": "2026-12-13T01:10:50.830Z",
+      "updatedAt": "2026-12-14T00:54:59.944Z",
+      "lastGoodAt": "2026-12-14T00:54:59.944Z",
       "eventCount": 26
     },
     {
@@ -82,9 +82,9 @@
         "closingDay": null
       },
       "status": "ok",
-      "updatedAt": "2026-12-13T01:10:51.439Z",
-      "lastGoodAt": "2026-12-13T01:10:51.439Z",
-      "eventCount": 8
+      "updatedAt": "2026-12-14T00:55:00.731Z",
+      "lastGoodAt": "2026-12-14T00:55:00.731Z",
+      "eventCount": 9
     },
     {
       "id": "steamboat",
@@ -103,7 +103,7 @@
         "closingDay": null
       },
       "status": "pending",
-      "updatedAt": "2026-12-13T01:11:06.850Z",
+      "updatedAt": "2026-12-14T00:55:24.190Z",
       "lastGoodAt": null,
       "eventCount": 0
     }
@@ -672,66 +672,6 @@
       "recurrence": "Special Event"
     },
     {
-      "id": "83ec546cb63b2fba",
-      "resortId": "copper",
-      "title": "Jib Jam presented by YETI",
-      "description": "No bibs. No judges. Just good times.",
-      "start": "2026-12-05",
-      "end": "2026-12-05",
-      "days": [
-        "2026-12-05"
-      ],
-      "allDay": false,
-      "timeText": "12:00 - 2:00 PM",
-      "locationType": "on-mountain",
-      "venue": "Hike Park",
-      "source": "resort",
-      "categories": [],
-      "url": "https://www.coppercolorado.com/events-activities/events-calendar/jib-jam-dec/",
-      "imageUrl": "",
-      "recurrence": null
-    },
-    {
-      "id": "2593b64f224d5d52",
-      "resortId": "copper",
-      "title": "Snowsation",
-      "description": "Dance for snow with great music, games, and more!",
-      "start": "2026-12-05",
-      "end": "2026-12-05",
-      "days": [
-        "2026-12-05"
-      ],
-      "allDay": true,
-      "timeText": "",
-      "locationType": "village",
-      "venue": "Eagle's Landing, Center Village",
-      "source": "resort",
-      "categories": [],
-      "url": "https://www.coppercolorado.com/events-activities/events-calendar/snowsation/",
-      "imageUrl": "",
-      "recurrence": null
-    },
-    {
-      "id": "459b2aa50b2e60a2",
-      "resortId": "eldora",
-      "title": "Peaks & Pints 2026",
-      "description": "It doesn't get much better than brews with views!",
-      "start": "2026-12-05",
-      "end": "2026-12-05",
-      "days": [
-        "2026-12-05"
-      ],
-      "allDay": true,
-      "timeText": "",
-      "locationType": "on-mountain",
-      "venue": "Eldora",
-      "source": "resort",
-      "categories": [],
-      "url": "https://www.eldora.com/activities-amenities/events/all-events/peaks-pints-2026/",
-      "imageUrl": "",
-      "recurrence": null
-    },
-    {
       "id": "9f4fd26431150ad5",
       "resortId": "eldora",
       "title": "Eldora Coworking Collective",
@@ -1097,6 +1037,26 @@
       "recurrence": null
     },
     {
+      "id": "f7b021e4fb07f444",
+      "resortId": "eldora",
+      "title": "Backcountry Workshop",
+      "description": "Avalanche beacon time trails with Mammut, an avalanche safety talk by AAI",
+      "start": "2027-01-15",
+      "end": "2027-01-15",
+      "days": [
+        "2027-01-15"
+      ],
+      "allDay": true,
+      "timeText": "",
+      "locationType": "on-mountain",
+      "venue": "Eldora",
+      "source": "resort",
+      "categories": [],
+      "url": "https://www.eldora.com/activities-amenities/events/all-events/backcountry-workshop-011527/",
+      "imageUrl": "",
+      "recurrence": null
+    },
+    {
       "id": "f40e8f12390dd7fc",
       "resortId": "copper",
       "title": "Uphill Race Series presented by Mammut | Challenge 1",
@@ -1241,6 +1201,26 @@
       "source": "resort",
       "categories": [],
       "url": "https://www.arapahoebasin.com/event/6th-alley-dinner-1/",
+      "imageUrl": "",
+      "recurrence": null
+    },
+    {
+      "id": "5921195b4916d962",
+      "resortId": "eldora",
+      "title": "Backcountry Workshop",
+      "description": "Avalanche beacon time trails with Mammut, an avalanche safety talk by AAI",
+      "start": "2027-01-29",
+      "end": "2027-01-29",
+      "days": [
+        "2027-01-29"
+      ],
+      "allDay": true,
+      "timeText": "",
+      "locationType": "on-mountain",
+      "venue": "Eldora",
+      "source": "resort",
+      "categories": [],
+      "url": "https://www.eldora.com/activities-amenities/events/all-events/backcountry-workshop-012927/",
       "imageUrl": "",
       "recurrence": null
     },
