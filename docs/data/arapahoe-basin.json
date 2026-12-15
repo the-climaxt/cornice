@@ -1,35 +1,15 @@
 {
   "resort": "arapahoe-basin",
   "name": "Arapahoe Basin",
-  "updatedAt": "2026-12-14T00:54:59.944Z",
+  "updatedAt": "2026-12-15T06:39:23.243Z",
   "status": "ok",
-  "lastGoodAt": "2026-12-14T00:54:59.944Z",
+  "lastGoodAt": "2026-12-15T06:39:23.243Z",
   "lastError": null,
   "ops": {
     "openingDay": null,
     "closingDay": null
   },
   "events": [
-    {
-      "id": "e5e6f9314e59c27a",
-      "resortId": "arapahoe-basin",
-      "title": "80th Anniversary Lift Takeover Lenawee",
-      "description": "",
-      "start": "2026-12-13",
-      "end": "2026-12-13",
-      "days": [
-        "2026-12-13"
-      ],
-      "allDay": true,
-      "timeText": "",
-      "locationType": "on-mountain",
-      "venue": "",
-      "source": "resort",
-      "categories": [],
-      "url": "https://www.arapahoebasin.com/event/lift-takeover-lenawee/",
-      "imageUrl": "",
-      "recurrence": null
-    },
     {
       "id": "09915a424a500b25",
       "resortId": "arapahoe-basin",
