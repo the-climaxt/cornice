@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-16T04:20:14.665Z",
-  "today": "2026-12-15",
+  "generatedAt": "2026-12-16T19:28:02.435Z",
+  "today": "2026-12-16",
   "resorts": [
     {
       "id": "winter-park",
@@ -19,7 +19,7 @@
         "closingDay": null
       },
       "status": "stale",
-      "updatedAt": "2026-12-16T04:19:49.519Z",
+      "updatedAt": "2026-12-16T19:27:36.413Z",
       "lastGoodAt": "2026-08-09T04:55:44.126Z",
       "eventCount": 25
     },
@@ -40,9 +40,9 @@
         "closingDay": null
       },
       "status": "ok",
-      "updatedAt": "2026-12-16T04:19:50.606Z",
-      "lastGoodAt": "2026-12-16T04:19:50.606Z",
-      "eventCount": 29
+      "updatedAt": "2026-12-16T19:27:38.706Z",
+      "lastGoodAt": "2026-12-16T19:27:38.706Z",
+      "eventCount": 34
     },
     {
       "id": "arapahoe-basin",
@@ -61,8 +61,8 @@
         "closingDay": null
       },
       "status": "ok",
-      "updatedAt": "2026-12-16T04:19:55.616Z",
-      "lastGoodAt": "2026-12-16T04:19:55.616Z",
+      "updatedAt": "2026-12-16T19:27:43.851Z",
+      "lastGoodAt": "2026-12-16T19:27:43.851Z",
       "eventCount": 25
     },
     {
@@ -82,9 +82,9 @@
         "closingDay": null
       },
       "status": "ok",
-      "updatedAt": "2026-12-16T04:19:56.063Z",
-      "lastGoodAt": "2026-12-16T04:19:56.063Z",
-      "eventCount": 11
+      "updatedAt": "2026-12-16T19:27:44.282Z",
+      "lastGoodAt": "2026-12-16T19:27:44.282Z",
+      "eventCount": 12
     },
     {
       "id": "steamboat",
@@ -103,7 +103,7 @@
         "closingDay": null
       },
       "status": "pending",
-      "updatedAt": "2026-12-16T04:20:14.663Z",
+      "updatedAt": "2026-12-16T19:28:02.433Z",
       "lastGoodAt": null,
       "eventCount": 0
     }
@@ -756,6 +756,46 @@
       "recurrence": null
     },
     {
+      "id": "74a81594242a7640",
+      "resortId": "eldora",
+      "title": "Women in High Places Après Event",
+      "description": "Women's Happy Hour, Panel Discussion, and Ski Film Showing",
+      "start": "2026-12-17",
+      "end": "2026-12-17",
+      "days": [
+        "2026-12-17"
+      ],
+      "allDay": true,
+      "timeText": "",
+      "locationType": "on-mountain",
+      "venue": "Upstairs Indian Peaks Lodge",
+      "source": "resort",
+      "categories": [],
+      "url": "https://www.eldora.com/activities-amenities/events/all-events/womens-apres-121726/",
+      "imageUrl": "",
+      "recurrence": null
+    },
+    {
+      "id": "e5dc9b25e6b1b99e",
+      "resortId": "copper",
+      "title": "Mug Club at JJ's presented by Play Forever Foundation and Odell Brewing Co.",
+      "description": "25oz. tankard, first beer free and $1 off drafts at JJ's all season.",
+      "start": "2026-12-19",
+      "end": "2026-12-19",
+      "days": [
+        "2026-12-19"
+      ],
+      "allDay": false,
+      "timeText": "3 - 5 PM",
+      "locationType": "on-mountain",
+      "venue": "JJ's Rocky Mountain Tavern",
+      "source": "resort",
+      "categories": [],
+      "url": "https://www.coppercolorado.com/events-activities/events-calendar/jjs-mug-club/",
+      "imageUrl": "",
+      "recurrence": null
+    },
+    {
       "id": "4652fd3bf9cdd60c",
       "resortId": "eldora",
       "title": "Demo Fest 2026",
@@ -957,6 +997,26 @@
       "recurrence": null
     },
     {
+      "id": "1981e298fa3be9f8",
+      "resortId": "copper",
+      "title": "Play Forever Thursdays - High Country Conservation Center",
+      "description": "On select Thursdays throughout the 2026/27 winter season, $99 lift tickets purchased online, in advance will have a portion of proceeds benefit 19 non-profit organizations over the course of 14 weeks. Lift ticket sales from January 7 will benefit High Country Conservation Center. Learn more about High Country Conservation Center here . *Please note, $99 Play Forever Thursday lift tickets can ONLY ",
+      "start": "2027-01-07",
+      "end": "2027-01-07",
+      "days": [
+        "2027-01-07"
+      ],
+      "allDay": true,
+      "timeText": "",
+      "locationType": "on-mountain",
+      "venue": "",
+      "source": "resort",
+      "categories": [],
+      "url": "https://www.coppercolorado.com/events-activities/events-calendar/pft-hc3/",
+      "imageUrl": "",
+      "recurrence": null
+    },
+    {
       "id": "6af89c36509e2813",
       "resortId": "eldora",
       "title": "Eldora Coworking Collective",
@@ -1033,6 +1093,26 @@
       "source": "resort",
       "categories": [],
       "url": "https://www.coppercolorado.com/events-activities/events-calendar/usasa-rocky-mountain-series-slopestyle/",
+      "imageUrl": "",
+      "recurrence": null
+    },
+    {
+      "id": "191f65f932c211b5",
+      "resortId": "copper",
+      "title": "Play Forever Thursdays - Mountain Sprouts Academy",
+      "description": "On select Thursdays throughout the 2026/27 winter season, $99 lift tickets purchased online, in advance will have a portion of proceeds benefit 19 non-profit organizations over 14 weeks. Lift ticket sales from January 14th will benefit Mountain Sprouts Academy. Learn more about Mountain Sprouts Academy . *Please note, $99 Play Forever Thursday lift tickets can ONLY be purchased online, in advance.",
+      "start": "2027-01-14",
+      "end": "2027-01-14",
+      "days": [
+        "2027-01-14"
+      ],
+      "allDay": true,
+      "timeText": "",
+      "locationType": "on-mountain",
+      "venue": "",
+      "source": "resort",
+      "categories": [],
+      "url": "https://www.coppercolorado.com/events-activities/events-calendar/pft-mountain-sprouts/",
       "imageUrl": "",
       "recurrence": null
     },
@@ -1837,6 +1917,26 @@
       "recurrence": null
     },
     {
+      "id": "2f712bddb6a389a9",
+      "resortId": "copper",
+      "title": "Party Laps",
+      "description": "FREE after-hours Party Laps",
+      "start": "2027-04-16",
+      "end": "2027-04-16",
+      "days": [
+        "2027-04-16"
+      ],
+      "allDay": false,
+      "timeText": "4:00 - 7:00pm",
+      "locationType": "on-mountain",
+      "venue": "Aerie",
+      "source": "resort",
+      "categories": [],
+      "url": "https://www.coppercolorado.com/events-activities/events-calendar/party-laps-april16/",
+      "imageUrl": "",
+      "recurrence": null
+    },
+    {
       "id": "bf3675dc1bc75e3b",
       "resortId": "arapahoe-basin",
       "title": "Moonlight Dinner Series - Luau",
@@ -1914,6 +2014,26 @@
       "source": "resort",
       "categories": [],
       "url": "https://www.coppercolorado.com/events-activities/events-calendar/peace-out/",
+      "imageUrl": "",
+      "recurrence": null
+    },
+    {
+      "id": "de5c2b55f8069522",
+      "resortId": "copper",
+      "title": "Party Laps",
+      "description": "FREE after-hours Party Laps",
+      "start": "2027-04-23",
+      "end": "2027-04-23",
+      "days": [
+        "2027-04-23"
+      ],
+      "allDay": false,
+      "timeText": "4:00 - 7:00pm",
+      "locationType": "on-mountain",
+      "venue": "Aerie",
+      "source": "resort",
+      "categories": [],
+      "url": "https://www.coppercolorado.com/events-activities/events-calendar/party-laps-april23/",
       "imageUrl": "",
       "recurrence": null
     },

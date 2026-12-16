@@ -1,9 +1,9 @@
 {
   "resort": "eldora",
   "name": "Eldora",
-  "updatedAt": "2026-12-16T04:19:56.063Z",
+  "updatedAt": "2026-12-16T19:27:44.282Z",
   "status": "ok",
-  "lastGoodAt": "2026-12-16T04:19:56.063Z",
+  "lastGoodAt": "2026-12-16T19:27:44.282Z",
   "lastError": null,
   "ops": {
     "openingDay": null,
@@ -68,6 +68,26 @@
       "source": "resort",
       "categories": [],
       "url": "https://www.eldora.com/activities-amenities/events/all-events/work-from-eldora-121726/",
+      "imageUrl": "",
+      "recurrence": null
+    },
+    {
+      "id": "74a81594242a7640",
+      "resortId": "eldora",
+      "title": "Women in High Places Après Event",
+      "description": "Women's Happy Hour, Panel Discussion, and Ski Film Showing",
+      "start": "2026-12-17",
+      "end": "2026-12-17",
+      "days": [
+        "2026-12-17"
+      ],
+      "allDay": true,
+      "timeText": "",
+      "locationType": "on-mountain",
+      "venue": "Upstairs Indian Peaks Lodge",
+      "source": "resort",
+      "categories": [],
+      "url": "https://www.eldora.com/activities-amenities/events/all-events/womens-apres-121726/",
       "imageUrl": "",
       "recurrence": null
     },
