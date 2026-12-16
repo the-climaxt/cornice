@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-15T06:39:34.522Z",
-  "today": "2026-12-14",
+  "generatedAt": "2026-12-16T04:20:14.665Z",
+  "today": "2026-12-15",
   "resorts": [
     {
       "id": "winter-park",
@@ -19,7 +19,7 @@
         "closingDay": null
       },
       "status": "stale",
-      "updatedAt": "2026-12-15T06:39:19.579Z",
+      "updatedAt": "2026-12-16T04:19:49.519Z",
       "lastGoodAt": "2026-08-09T04:55:44.126Z",
       "eventCount": 25
     },
@@ -40,9 +40,9 @@
         "closingDay": null
       },
       "status": "ok",
-      "updatedAt": "2026-12-15T06:39:19.906Z",
-      "lastGoodAt": "2026-12-15T06:39:19.906Z",
-      "eventCount": 28
+      "updatedAt": "2026-12-16T04:19:50.606Z",
+      "lastGoodAt": "2026-12-16T04:19:50.606Z",
+      "eventCount": 29
     },
     {
       "id": "arapahoe-basin",
@@ -61,8 +61,8 @@
         "closingDay": null
       },
       "status": "ok",
-      "updatedAt": "2026-12-15T06:39:23.243Z",
-      "lastGoodAt": "2026-12-15T06:39:23.243Z",
+      "updatedAt": "2026-12-16T04:19:55.616Z",
+      "lastGoodAt": "2026-12-16T04:19:55.616Z",
       "eventCount": 25
     },
     {
@@ -82,9 +82,9 @@
         "closingDay": null
       },
       "status": "ok",
-      "updatedAt": "2026-12-15T06:39:24.046Z",
-      "lastGoodAt": "2026-12-15T06:39:24.046Z",
-      "eventCount": 9
+      "updatedAt": "2026-12-16T04:19:56.063Z",
+      "lastGoodAt": "2026-12-16T04:19:56.063Z",
+      "eventCount": 11
     },
     {
       "id": "steamboat",
@@ -103,7 +103,7 @@
         "closingDay": null
       },
       "status": "pending",
-      "updatedAt": "2026-12-15T06:39:34.520Z",
+      "updatedAt": "2026-12-16T04:20:14.663Z",
       "lastGoodAt": null,
       "eventCount": 0
     }
@@ -957,6 +957,26 @@
       "recurrence": null
     },
     {
+      "id": "6af89c36509e2813",
+      "resortId": "eldora",
+      "title": "Eldora Coworking Collective",
+      "description": "Ski/ride and work from the mountain",
+      "start": "2027-01-07",
+      "end": "2027-01-07",
+      "days": [
+        "2027-01-07"
+      ],
+      "allDay": true,
+      "timeText": "",
+      "locationType": "on-mountain",
+      "venue": "Eldora Mountain - West Wing",
+      "source": "resort",
+      "categories": [],
+      "url": "https://www.eldora.com/activities-amenities/events/all-events/work-from-eldora-010727/",
+      "imageUrl": "",
+      "recurrence": null
+    },
+    {
       "id": "ac04d7f5d9ce3e6f",
       "resortId": "arapahoe-basin",
       "title": "Uphill & Chill - Breakfast presented by Smartwool",
@@ -1013,6 +1033,26 @@
       "source": "resort",
       "categories": [],
       "url": "https://www.coppercolorado.com/events-activities/events-calendar/usasa-rocky-mountain-series-slopestyle/",
+      "imageUrl": "",
+      "recurrence": null
+    },
+    {
+      "id": "8072ecf4678e3b1a",
+      "resortId": "eldora",
+      "title": "Eldora Coworking Collective",
+      "description": "Ski/ride and work from the mountain",
+      "start": "2027-01-14",
+      "end": "2027-01-14",
+      "days": [
+        "2027-01-14"
+      ],
+      "allDay": true,
+      "timeText": "",
+      "locationType": "on-mountain",
+      "venue": "Eldora Mountain - West Wing",
+      "source": "resort",
+      "categories": [],
+      "url": "https://www.eldora.com/activities-amenities/events/all-events/work-from-eldora-011427/",
       "imageUrl": "",
       "recurrence": null
     },
@@ -1853,6 +1893,27 @@
       "source": "resort",
       "categories": [],
       "url": "https://www.coppercolorado.com/events-activities/events-calendar/copper-live-apr10/",
+      "imageUrl": "",
+      "recurrence": null
+    },
+    {
+      "id": "5c0b861bd0463374",
+      "resortId": "copper",
+      "title": "Peace Out In Central Park presented by Mountain Dew",
+      "description": "PEACE OUT with Danny Davis is back!",
+      "start": "2027-04-17",
+      "end": "2027-04-18",
+      "days": [
+        "2027-04-17",
+        "2027-04-18"
+      ],
+      "allDay": true,
+      "timeText": "",
+      "locationType": "on-mountain",
+      "venue": "Copper Mountain",
+      "source": "resort",
+      "categories": [],
+      "url": "https://www.coppercolorado.com/events-activities/events-calendar/peace-out/",
       "imageUrl": "",
       "recurrence": null
     },

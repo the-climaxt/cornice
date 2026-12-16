@@ -1,9 +1,9 @@
 {
   "resort": "eldora",
   "name": "Eldora",
-  "updatedAt": "2026-12-15T06:39:24.046Z",
+  "updatedAt": "2026-12-16T04:19:56.063Z",
   "status": "ok",
-  "lastGoodAt": "2026-12-15T06:39:24.046Z",
+  "lastGoodAt": "2026-12-16T04:19:56.063Z",
   "lastError": null,
   "ops": {
     "openingDay": null,
@@ -109,6 +109,46 @@
       "source": "resort",
       "categories": [],
       "url": "https://www.eldora.com/activities-amenities/events/all-events/yule-fest-2026/",
+      "imageUrl": "",
+      "recurrence": null
+    },
+    {
+      "id": "6af89c36509e2813",
+      "resortId": "eldora",
+      "title": "Eldora Coworking Collective",
+      "description": "Ski/ride and work from the mountain",
+      "start": "2027-01-07",
+      "end": "2027-01-07",
+      "days": [
+        "2027-01-07"
+      ],
+      "allDay": true,
+      "timeText": "",
+      "locationType": "on-mountain",
+      "venue": "Eldora Mountain - West Wing",
+      "source": "resort",
+      "categories": [],
+      "url": "https://www.eldora.com/activities-amenities/events/all-events/work-from-eldora-010727/",
+      "imageUrl": "",
+      "recurrence": null
+    },
+    {
+      "id": "8072ecf4678e3b1a",
+      "resortId": "eldora",
+      "title": "Eldora Coworking Collective",
+      "description": "Ski/ride and work from the mountain",
+      "start": "2027-01-14",
+      "end": "2027-01-14",
+      "days": [
+        "2027-01-14"
+      ],
+      "allDay": true,
+      "timeText": "",
+      "locationType": "on-mountain",
+      "venue": "Eldora Mountain - West Wing",
+      "source": "resort",
+      "categories": [],
+      "url": "https://www.eldora.com/activities-amenities/events/all-events/work-from-eldora-011427/",
       "imageUrl": "",
       "recurrence": null
     },
