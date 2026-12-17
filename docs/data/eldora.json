@@ -1,9 +1,9 @@
 {
   "resort": "eldora",
   "name": "Eldora",
-  "updatedAt": "2026-12-16T19:27:44.282Z",
+  "updatedAt": "2026-12-17T15:49:03.470Z",
   "status": "ok",
-  "lastGoodAt": "2026-12-16T19:27:44.282Z",
+  "lastGoodAt": "2026-12-17T15:49:03.470Z",
   "lastError": null,
   "ops": {
     "openingDay": null,
