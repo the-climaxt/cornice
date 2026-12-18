@@ -1,9 +1,9 @@
 {
   "resort": "copper",
   "name": "Copper Mountain",
-  "updatedAt": "2026-12-17T15:48:57.868Z",
+  "updatedAt": "2026-12-18T15:46:11.081Z",
   "status": "ok",
-  "lastGoodAt": "2026-12-17T15:48:57.868Z",
+  "lastGoodAt": "2026-12-18T15:46:11.081Z",
   "lastError": null,
   "ops": {
     "openingDay": null,
@@ -231,6 +231,26 @@
       "source": "resort",
       "categories": [],
       "url": "https://www.coppercolorado.com/events-activities/events-calendar/usasa-rocky-mountain-series-slopestyle-2/",
+      "imageUrl": "",
+      "recurrence": null
+    },
+    {
+      "id": "3dd666922152df0c",
+      "resortId": "copper",
+      "title": "Play Forever Thursdays - Elevated Community Health",
+      "description": "On select Thursdays throughout the 2026/27 winter season, $99 lift tickets purchased online, in advance will have a portion of proceeds benefit 19 non-profit organizations over 14 weeks. Lift ticket sales from January 21st will benefit Elevated Community Health. Learn more about the Elevated Community Health . *Please note, $99 Play Forever Thursday lift tickets can ONLY be purchased online, in ad",
+      "start": "2027-01-21",
+      "end": "2027-01-21",
+      "days": [
+        "2027-01-21"
+      ],
+      "allDay": true,
+      "timeText": "",
+      "locationType": "on-mountain",
+      "venue": "",
+      "source": "resort",
+      "categories": [],
+      "url": "https://www.coppercolorado.com/events-activities/events-calendar/pft-sccc/",
       "imageUrl": "",
       "recurrence": null
     },

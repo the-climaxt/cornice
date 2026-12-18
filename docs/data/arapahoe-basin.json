@@ -1,9 +1,9 @@
 {
   "resort": "arapahoe-basin",
   "name": "Arapahoe Basin",
-  "updatedAt": "2026-12-17T15:49:02.768Z",
+  "updatedAt": "2026-12-18T15:46:16.978Z",
   "status": "ok",
-  "lastGoodAt": "2026-12-17T15:49:02.768Z",
+  "lastGoodAt": "2026-12-18T15:46:16.978Z",
   "lastError": null,
   "ops": {
     "openingDay": null,
@@ -168,6 +168,26 @@
       "source": "resort",
       "categories": [],
       "url": "https://www.arapahoebasin.com/event/moonlight-dinner-italy/",
+      "imageUrl": "",
+      "recurrence": null
+    },
+    {
+      "id": "a1dd5afc362d3df2",
+      "resortId": "arapahoe-basin",
+      "title": "Rise and Shine Plus",
+      "description": "",
+      "start": "2027-01-23",
+      "end": "2027-01-23",
+      "days": [
+        "2027-01-23"
+      ],
+      "allDay": true,
+      "timeText": "",
+      "locationType": "on-mountain",
+      "venue": "",
+      "source": "resort",
+      "categories": [],
+      "url": "https://www.arapahoebasin.com/event/rise-and-shine-plus-2/",
       "imageUrl": "",
       "recurrence": null
     },

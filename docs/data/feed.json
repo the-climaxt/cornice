@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-17T15:49:19.580Z",
-  "today": "2026-12-17",
+  "generatedAt": "2026-12-18T15:46:27.838Z",
+  "today": "2026-12-18",
   "resorts": [
     {
       "id": "winter-park",
@@ -19,7 +19,7 @@
         "closingDay": null
       },
       "status": "stale",
-      "updatedAt": "2026-12-17T15:48:57.559Z",
+      "updatedAt": "2026-12-18T15:46:10.349Z",
       "lastGoodAt": "2026-08-09T04:55:44.126Z",
       "eventCount": 25
     },
@@ -40,9 +40,9 @@
         "closingDay": null
       },
       "status": "ok",
-      "updatedAt": "2026-12-17T15:48:57.868Z",
-      "lastGoodAt": "2026-12-17T15:48:57.868Z",
-      "eventCount": 34
+      "updatedAt": "2026-12-18T15:46:11.081Z",
+      "lastGoodAt": "2026-12-18T15:46:11.081Z",
+      "eventCount": 35
     },
     {
       "id": "arapahoe-basin",
@@ -61,9 +61,9 @@
         "closingDay": null
       },
       "status": "ok",
-      "updatedAt": "2026-12-17T15:49:02.768Z",
-      "lastGoodAt": "2026-12-17T15:49:02.768Z",
-      "eventCount": 25
+      "updatedAt": "2026-12-18T15:46:16.978Z",
+      "lastGoodAt": "2026-12-18T15:46:16.978Z",
+      "eventCount": 26
     },
     {
       "id": "eldora",
@@ -82,9 +82,9 @@
         "closingDay": null
       },
       "status": "ok",
-      "updatedAt": "2026-12-17T15:49:03.470Z",
-      "lastGoodAt": "2026-12-17T15:49:03.470Z",
-      "eventCount": 12
+      "updatedAt": "2026-12-18T15:46:17.345Z",
+      "lastGoodAt": "2026-12-18T15:46:17.345Z",
+      "eventCount": 11
     },
     {
       "id": "steamboat",
@@ -103,7 +103,7 @@
         "closingDay": null
       },
       "status": "pending",
-      "updatedAt": "2026-12-17T15:49:19.578Z",
+      "updatedAt": "2026-12-18T15:46:27.836Z",
       "lastGoodAt": null,
       "eventCount": 0
     }
@@ -672,26 +672,6 @@
       "recurrence": "Special Event"
     },
     {
-      "id": "9f4fd26431150ad5",
-      "resortId": "eldora",
-      "title": "Eldora Coworking Collective",
-      "description": "Ski/ride and work from the mountain",
-      "start": "2026-12-10",
-      "end": "2026-12-10",
-      "days": [
-        "2026-12-10"
-      ],
-      "allDay": true,
-      "timeText": "",
-      "locationType": "on-mountain",
-      "venue": "Eldora Mountain - West Wing",
-      "source": "resort",
-      "categories": [],
-      "url": "https://www.eldora.com/activities-amenities/events/all-events/work-from-eldora-121026/",
-      "imageUrl": "",
-      "recurrence": null
-    },
-    {
       "id": "ee16f351257b04d5",
       "resortId": "eldora",
       "title": "Un-Invitational 2026",
@@ -1198,6 +1178,26 @@
       "recurrence": null
     },
     {
+      "id": "3dd666922152df0c",
+      "resortId": "copper",
+      "title": "Play Forever Thursdays - Elevated Community Health",
+      "description": "On select Thursdays throughout the 2026/27 winter season, $99 lift tickets purchased online, in advance will have a portion of proceeds benefit 19 non-profit organizations over 14 weeks. Lift ticket sales from January 21st will benefit Elevated Community Health. Learn more about the Elevated Community Health . *Please note, $99 Play Forever Thursday lift tickets can ONLY be purchased online, in ad",
+      "start": "2027-01-21",
+      "end": "2027-01-21",
+      "days": [
+        "2027-01-21"
+      ],
+      "allDay": true,
+      "timeText": "",
+      "locationType": "on-mountain",
+      "venue": "",
+      "source": "resort",
+      "categories": [],
+      "url": "https://www.coppercolorado.com/events-activities/events-calendar/pft-sccc/",
+      "imageUrl": "",
+      "recurrence": null
+    },
+    {
       "id": "8b704b6db98d2a01",
       "resortId": "eldora",
       "title": "Moonlight Tour & Dinner Series",
@@ -1255,6 +1255,26 @@
       "source": "resort",
       "categories": [],
       "url": "https://www.arapahoebasin.com/event/moonlight-dinner-italy/",
+      "imageUrl": "",
+      "recurrence": null
+    },
+    {
+      "id": "a1dd5afc362d3df2",
+      "resortId": "arapahoe-basin",
+      "title": "Rise and Shine Plus",
+      "description": "",
+      "start": "2027-01-23",
+      "end": "2027-01-23",
+      "days": [
+        "2027-01-23"
+      ],
+      "allDay": true,
+      "timeText": "",
+      "locationType": "on-mountain",
+      "venue": "",
+      "source": "resort",
+      "categories": [],
+      "url": "https://www.arapahoebasin.com/event/rise-and-shine-plus-2/",
       "imageUrl": "",
       "recurrence": null
     },

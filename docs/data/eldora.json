@@ -1,35 +1,15 @@
 {
   "resort": "eldora",
   "name": "Eldora",
-  "updatedAt": "2026-12-17T15:49:03.470Z",
+  "updatedAt": "2026-12-18T15:46:17.345Z",
   "status": "ok",
-  "lastGoodAt": "2026-12-17T15:49:03.470Z",
+  "lastGoodAt": "2026-12-18T15:46:17.345Z",
   "lastError": null,
   "ops": {
     "openingDay": null,
     "closingDay": null
   },
   "events": [
-    {
-      "id": "9f4fd26431150ad5",
-      "resortId": "eldora",
-      "title": "Eldora Coworking Collective",
-      "description": "Ski/ride and work from the mountain",
-      "start": "2026-12-10",
-      "end": "2026-12-10",
-      "days": [
-        "2026-12-10"
-      ],
-      "allDay": true,
-      "timeText": "",
-      "locationType": "on-mountain",
-      "venue": "Eldora Mountain - West Wing",
-      "source": "resort",
-      "categories": [],
-      "url": "https://www.eldora.com/activities-amenities/events/all-events/work-from-eldora-121026/",
-      "imageUrl": "",
-      "recurrence": null
-    },
     {
       "id": "ee16f351257b04d5",
       "resortId": "eldora",
