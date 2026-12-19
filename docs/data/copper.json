@@ -1,9 +1,9 @@
 {
   "resort": "copper",
   "name": "Copper Mountain",
-  "updatedAt": "2026-12-18T15:46:11.081Z",
+  "updatedAt": "2026-12-19T14:59:15.277Z",
   "status": "ok",
-  "lastGoodAt": "2026-12-18T15:46:11.081Z",
+  "lastGoodAt": "2026-12-19T14:59:15.277Z",
   "lastError": null,
   "ops": {
     "openingDay": null,
@@ -250,7 +250,7 @@
       "venue": "",
       "source": "resort",
       "categories": [],
-      "url": "https://www.coppercolorado.com/events-activities/events-calendar/pft-sccc/",
+      "url": "https://www.coppercolorado.com/events-activities/events-calendar/pft-ech/",
       "imageUrl": "",
       "recurrence": null
     },
@@ -277,6 +277,26 @@
       "source": "resort",
       "categories": [],
       "url": "https://www.coppercolorado.com/events-activities/events-calendar/us-revolution-tour/",
+      "imageUrl": "",
+      "recurrence": null
+    },
+    {
+      "id": "b4b244cb9899191a",
+      "resortId": "copper",
+      "title": "Play Forever Thursdays - Snow Angel Foundation",
+      "description": "On select Thursdays throughout the 2026/27 winter season, $99 lift tickets purchased online, in advance will have a portion of proceeds benefit 19 non-profit organizations over 14 weeks. Lift ticket sales on Jan. 28 will benefit the Snow Angel Foundation. Learn more about Snow Angel Foundation . *Please note, $99 Play Forever Thursday lift tickets can ONLY be purchased online, in advance. They wil",
+      "start": "2027-01-28",
+      "end": "2027-01-28",
+      "days": [
+        "2027-01-28"
+      ],
+      "allDay": true,
+      "timeText": "",
+      "locationType": "on-mountain",
+      "venue": "",
+      "source": "resort",
+      "categories": [],
+      "url": "https://www.coppercolorado.com/events-activities/events-calendar/pft-saf/",
       "imageUrl": "",
       "recurrence": null
     },

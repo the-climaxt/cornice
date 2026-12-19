@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-18T15:46:27.838Z",
-  "today": "2026-12-18",
+  "generatedAt": "2026-12-19T14:59:43.815Z",
+  "today": "2026-12-19",
   "resorts": [
     {
       "id": "winter-park",
@@ -19,7 +19,7 @@
         "closingDay": null
       },
       "status": "stale",
-      "updatedAt": "2026-12-18T15:46:10.349Z",
+      "updatedAt": "2026-12-19T14:59:14.982Z",
       "lastGoodAt": "2026-08-09T04:55:44.126Z",
       "eventCount": 25
     },
@@ -40,9 +40,9 @@
         "closingDay": null
       },
       "status": "ok",
-      "updatedAt": "2026-12-18T15:46:11.081Z",
-      "lastGoodAt": "2026-12-18T15:46:11.081Z",
-      "eventCount": 35
+      "updatedAt": "2026-12-19T14:59:15.277Z",
+      "lastGoodAt": "2026-12-19T14:59:15.277Z",
+      "eventCount": 36
     },
     {
       "id": "arapahoe-basin",
@@ -61,8 +61,8 @@
         "closingDay": null
       },
       "status": "ok",
-      "updatedAt": "2026-12-18T15:46:16.978Z",
-      "lastGoodAt": "2026-12-18T15:46:16.978Z",
+      "updatedAt": "2026-12-19T14:59:21.496Z",
+      "lastGoodAt": "2026-12-19T14:59:21.496Z",
       "eventCount": 26
     },
     {
@@ -82,8 +82,8 @@
         "closingDay": null
       },
       "status": "ok",
-      "updatedAt": "2026-12-18T15:46:17.345Z",
-      "lastGoodAt": "2026-12-18T15:46:17.345Z",
+      "updatedAt": "2026-12-19T14:59:22.197Z",
+      "lastGoodAt": "2026-12-19T14:59:22.197Z",
       "eventCount": 11
     },
     {
@@ -103,7 +103,7 @@
         "closingDay": null
       },
       "status": "pending",
-      "updatedAt": "2026-12-18T15:46:27.836Z",
+      "updatedAt": "2026-12-19T14:59:43.814Z",
       "lastGoodAt": null,
       "eventCount": 0
     }
@@ -1193,7 +1193,7 @@
       "venue": "",
       "source": "resort",
       "categories": [],
-      "url": "https://www.coppercolorado.com/events-activities/events-calendar/pft-sccc/",
+      "url": "https://www.coppercolorado.com/events-activities/events-calendar/pft-ech/",
       "imageUrl": "",
       "recurrence": null
     },
@@ -1301,6 +1301,26 @@
       "source": "resort",
       "categories": [],
       "url": "https://www.coppercolorado.com/events-activities/events-calendar/us-revolution-tour/",
+      "imageUrl": "",
+      "recurrence": null
+    },
+    {
+      "id": "b4b244cb9899191a",
+      "resortId": "copper",
+      "title": "Play Forever Thursdays - Snow Angel Foundation",
+      "description": "On select Thursdays throughout the 2026/27 winter season, $99 lift tickets purchased online, in advance will have a portion of proceeds benefit 19 non-profit organizations over 14 weeks. Lift ticket sales on Jan. 28 will benefit the Snow Angel Foundation. Learn more about Snow Angel Foundation . *Please note, $99 Play Forever Thursday lift tickets can ONLY be purchased online, in advance. They wil",
+      "start": "2027-01-28",
+      "end": "2027-01-28",
+      "days": [
+        "2027-01-28"
+      ],
+      "allDay": true,
+      "timeText": "",
+      "locationType": "on-mountain",
+      "venue": "",
+      "source": "resort",
+      "categories": [],
+      "url": "https://www.coppercolorado.com/events-activities/events-calendar/pft-saf/",
       "imageUrl": "",
       "recurrence": null
     },
