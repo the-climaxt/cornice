@@ -1,9 +1,9 @@
 {
   "resort": "arapahoe-basin",
   "name": "Arapahoe Basin",
-  "updatedAt": "2026-12-19T14:59:21.496Z",
+  "updatedAt": "2026-12-20T15:15:14.377Z",
   "status": "ok",
-  "lastGoodAt": "2026-12-19T14:59:21.496Z",
+  "lastGoodAt": "2026-12-20T15:15:14.377Z",
   "lastError": null,
   "ops": {
     "openingDay": null,
@@ -293,6 +293,26 @@
       "recurrence": null
     },
     {
+      "id": "d5fceb522e7e23c0",
+      "resortId": "arapahoe-basin",
+      "title": "Ninety-Pound Rucksack Challenge",
+      "description": "",
+      "start": "2027-02-18",
+      "end": "2027-02-18",
+      "days": [
+        "2027-02-18"
+      ],
+      "allDay": true,
+      "timeText": "",
+      "locationType": "on-mountain",
+      "venue": "",
+      "source": "resort",
+      "categories": [],
+      "url": "https://www.arapahoebasin.com/event/rucksack-challenge/",
+      "imageUrl": "",
+      "recurrence": null
+    },
+    {
       "id": "46edd7c7e09a286f",
       "resortId": "arapahoe-basin",
       "title": "Moonlight Dinner Series - Central America",
@@ -349,6 +369,26 @@
       "source": "resort",
       "categories": [],
       "url": "https://www.arapahoebasin.com/event/lift-takeover-montezuma/",
+      "imageUrl": "",
+      "recurrence": null
+    },
+    {
+      "id": "0de7f5cae16ba5c0",
+      "resortId": "arapahoe-basin",
+      "title": "International Women's Day presented by Smartwool",
+      "description": "",
+      "start": "2027-03-07",
+      "end": "2027-03-07",
+      "days": [
+        "2027-03-07"
+      ],
+      "allDay": true,
+      "timeText": "",
+      "locationType": "on-mountain",
+      "venue": "",
+      "source": "resort",
+      "categories": [],
+      "url": "https://www.arapahoebasin.com/event/iwd/",
       "imageUrl": "",
       "recurrence": null
     },
