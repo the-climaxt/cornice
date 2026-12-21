@@ -1,35 +1,15 @@
 {
   "resort": "eldora",
   "name": "Eldora",
-  "updatedAt": "2026-12-20T15:15:15.024Z",
+  "updatedAt": "2026-12-21T18:58:12.686Z",
   "status": "ok",
-  "lastGoodAt": "2026-12-20T15:15:15.024Z",
+  "lastGoodAt": "2026-12-21T18:58:12.686Z",
   "lastError": null,
   "ops": {
     "openingDay": null,
     "closingDay": null
   },
   "events": [
-    {
-      "id": "ee16f351257b04d5",
-      "resortId": "eldora",
-      "title": "Un-Invitational 2026",
-      "description": "Get ready for a weekend of park skiing, filming, and good vibes at Eldora!",
-      "start": "2026-12-12",
-      "end": "2026-12-13",
-      "days": [
-        "2026-12-13"
-      ],
-      "allDay": true,
-      "timeText": "",
-      "locationType": "on-mountain",
-      "venue": "Woodward Eldora",
-      "source": "resort",
-      "categories": [],
-      "url": "https://www.eldora.com/activities-amenities/events/all-events/Un-Invitational2026/",
-      "imageUrl": "",
-      "recurrence": null
-    },
     {
       "id": "8394bee37c58c487",
       "resortId": "eldora",

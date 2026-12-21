@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-20T15:15:26.803Z",
-  "today": "2026-12-20",
+  "generatedAt": "2026-12-21T18:58:27.714Z",
+  "today": "2026-12-21",
   "resorts": [
     {
       "id": "winter-park",
@@ -19,7 +19,7 @@
         "closingDay": null
       },
       "status": "stale",
-      "updatedAt": "2026-12-20T15:15:10.217Z",
+      "updatedAt": "2026-12-21T18:58:08.581Z",
       "lastGoodAt": "2026-08-09T04:55:44.126Z",
       "eventCount": 25
     },
@@ -40,8 +40,8 @@
         "closingDay": null
       },
       "status": "ok",
-      "updatedAt": "2026-12-20T15:15:10.617Z",
-      "lastGoodAt": "2026-12-20T15:15:10.617Z",
+      "updatedAt": "2026-12-21T18:58:09.087Z",
+      "lastGoodAt": "2026-12-21T18:58:09.087Z",
       "eventCount": 36
     },
     {
@@ -61,9 +61,9 @@
         "closingDay": null
       },
       "status": "ok",
-      "updatedAt": "2026-12-20T15:15:14.377Z",
-      "lastGoodAt": "2026-12-20T15:15:14.377Z",
-      "eventCount": 28
+      "updatedAt": "2026-12-21T18:58:12.494Z",
+      "lastGoodAt": "2026-12-21T18:58:12.494Z",
+      "eventCount": 43
     },
     {
       "id": "eldora",
@@ -82,9 +82,9 @@
         "closingDay": null
       },
       "status": "ok",
-      "updatedAt": "2026-12-20T15:15:15.024Z",
-      "lastGoodAt": "2026-12-20T15:15:15.024Z",
-      "eventCount": 11
+      "updatedAt": "2026-12-21T18:58:12.686Z",
+      "lastGoodAt": "2026-12-21T18:58:12.686Z",
+      "eventCount": 10
     },
     {
       "id": "steamboat",
@@ -103,7 +103,7 @@
         "closingDay": null
       },
       "status": "pending",
-      "updatedAt": "2026-12-20T15:15:26.802Z",
+      "updatedAt": "2026-12-21T18:58:27.712Z",
       "lastGoodAt": null,
       "eventCount": 0
     }
@@ -672,26 +672,6 @@
       "recurrence": "Special Event"
     },
     {
-      "id": "ee16f351257b04d5",
-      "resortId": "eldora",
-      "title": "Un-Invitational 2026",
-      "description": "Get ready for a weekend of park skiing, filming, and good vibes at Eldora!",
-      "start": "2026-12-12",
-      "end": "2026-12-13",
-      "days": [
-        "2026-12-13"
-      ],
-      "allDay": true,
-      "timeText": "",
-      "locationType": "on-mountain",
-      "venue": "Woodward Eldora",
-      "source": "resort",
-      "categories": [],
-      "url": "https://www.eldora.com/activities-amenities/events/all-events/Un-Invitational2026/",
-      "imageUrl": "",
-      "recurrence": null
-    },
-    {
       "id": "9c6ef91bba76c55f",
       "resortId": "copper",
       "title": "Toyota U.S. Grand Prix",
@@ -812,26 +792,6 @@
       "source": "resort",
       "categories": [],
       "url": "https://www.eldora.com/activities-amenities/events/all-events/yule-fest-2026/",
-      "imageUrl": "",
-      "recurrence": null
-    },
-    {
-      "id": "09915a424a500b25",
-      "resortId": "arapahoe-basin",
-      "title": "Rise N' Shine Rando Series #4 presented by Mammut",
-      "description": "",
-      "start": "2026-12-22",
-      "end": "2026-12-22",
-      "days": [
-        "2026-12-22"
-      ],
-      "allDay": true,
-      "timeText": "",
-      "locationType": "on-mountain",
-      "venue": "",
-      "source": "resort",
-      "categories": [],
-      "url": "https://www.arapahoebasin.com/event/rise-n-shine-rando-4/",
       "imageUrl": "",
       "recurrence": null
     },
@@ -976,6 +936,46 @@
       "recurrence": null
     },
     {
+      "id": "df79f060cdc575be",
+      "resortId": "arapahoe-basin",
+      "title": "Rise N' Shine Rando Series #4 presented by Mammut",
+      "description": "",
+      "start": "2027-01-05",
+      "end": "2027-01-05",
+      "days": [
+        "2027-01-05"
+      ],
+      "allDay": true,
+      "timeText": "",
+      "locationType": "on-mountain",
+      "venue": "",
+      "source": "resort",
+      "categories": [],
+      "url": "https://www.arapahoebasin.com/event/rise-n-shine-rando-4/",
+      "imageUrl": "",
+      "recurrence": null
+    },
+    {
+      "id": "a01dc8ca160e32ea",
+      "resortId": "arapahoe-basin",
+      "title": "FDRD Ski With a Ranger Tours",
+      "description": "",
+      "start": "2027-01-07",
+      "end": "2027-01-07",
+      "days": [
+        "2027-01-07"
+      ],
+      "allDay": true,
+      "timeText": "",
+      "locationType": "on-mountain",
+      "venue": "",
+      "source": "resort",
+      "categories": [],
+      "url": "https://www.arapahoebasin.com/event/FDRD-Tour/",
+      "imageUrl": "",
+      "recurrence": null
+    },
+    {
       "id": "1981e298fa3be9f8",
       "resortId": "copper",
       "title": "Play Forever Thursdays - High Country Conservation Center",
@@ -1072,6 +1072,26 @@
       "source": "resort",
       "categories": [],
       "url": "https://www.coppercolorado.com/events-activities/events-calendar/usasa-rocky-mountain-series-slopestyle/",
+      "imageUrl": "",
+      "recurrence": null
+    },
+    {
+      "id": "7ccf0bb64b4cd8f3",
+      "resortId": "arapahoe-basin",
+      "title": "FDRD Ski With a Ranger Tours",
+      "description": "",
+      "start": "2027-01-14",
+      "end": "2027-01-14",
+      "days": [
+        "2027-01-14"
+      ],
+      "allDay": true,
+      "timeText": "",
+      "locationType": "on-mountain",
+      "venue": "",
+      "source": "resort",
+      "categories": [],
+      "url": "https://www.arapahoebasin.com/event/FDRD-Tour/1",
       "imageUrl": "",
       "recurrence": null
     },
@@ -1173,6 +1193,26 @@
       "source": "resort",
       "categories": [],
       "url": "https://www.coppercolorado.com/events-activities/events-calendar/usasa-rocky-mountain-series-slopestyle-2/",
+      "imageUrl": "",
+      "recurrence": null
+    },
+    {
+      "id": "5a8ab0eecc7e460c",
+      "resortId": "arapahoe-basin",
+      "title": "FDRD Ski With a Ranger Tours",
+      "description": "",
+      "start": "2027-01-21",
+      "end": "2027-01-21",
+      "days": [
+        "2027-01-21"
+      ],
+      "allDay": true,
+      "timeText": "",
+      "locationType": "on-mountain",
+      "venue": "",
+      "source": "resort",
+      "categories": [],
+      "url": "https://www.arapahoebasin.com/event/FDRD-Tour/2",
       "imageUrl": "",
       "recurrence": null
     },
@@ -1304,6 +1344,26 @@
       "recurrence": null
     },
     {
+      "id": "2070f7aba32d6240",
+      "resortId": "arapahoe-basin",
+      "title": "FDRD Ski With a Ranger Tours",
+      "description": "",
+      "start": "2027-01-28",
+      "end": "2027-01-28",
+      "days": [
+        "2027-01-28"
+      ],
+      "allDay": true,
+      "timeText": "",
+      "locationType": "on-mountain",
+      "venue": "",
+      "source": "resort",
+      "categories": [],
+      "url": "https://www.arapahoebasin.com/event/FDRD-Tour/3",
+      "imageUrl": "",
+      "recurrence": null
+    },
+    {
       "id": "b4b244cb9899191a",
       "resortId": "copper",
       "title": "Play Forever Thursdays - Snow Angel Foundation",
@@ -1430,6 +1490,26 @@
       "recurrence": null
     },
     {
+      "id": "dcb51247fc5d1959",
+      "resortId": "arapahoe-basin",
+      "title": "FDRD Ski With a Ranger Tours",
+      "description": "",
+      "start": "2027-02-04",
+      "end": "2027-02-04",
+      "days": [
+        "2027-02-04"
+      ],
+      "allDay": true,
+      "timeText": "",
+      "locationType": "on-mountain",
+      "venue": "",
+      "source": "resort",
+      "categories": [],
+      "url": "https://www.arapahoebasin.com/event/FDRD-Tour/4",
+      "imageUrl": "",
+      "recurrence": null
+    },
+    {
       "id": "3f2a89291309ee22",
       "resortId": "arapahoe-basin",
       "title": "80th Anniversary Lift Takeover Beavers",
@@ -1446,6 +1526,26 @@
       "source": "resort",
       "categories": [],
       "url": "https://www.arapahoebasin.com/event/lift-takeover-beavers/",
+      "imageUrl": "",
+      "recurrence": null
+    },
+    {
+      "id": "56bb0ffcba317659",
+      "resortId": "arapahoe-basin",
+      "title": "FDRD Ski With a Ranger Tours",
+      "description": "",
+      "start": "2027-02-11",
+      "end": "2027-02-11",
+      "days": [
+        "2027-02-11"
+      ],
+      "allDay": true,
+      "timeText": "",
+      "locationType": "on-mountain",
+      "venue": "",
+      "source": "resort",
+      "categories": [],
+      "url": "https://www.arapahoebasin.com/event/FDRD-Tour/5",
       "imageUrl": "",
       "recurrence": null
     },
@@ -1527,6 +1627,26 @@
       "source": "resort",
       "categories": [],
       "url": "https://www.coppercolorado.com/events-activities/events-calendar/copper-live-feb13/",
+      "imageUrl": "",
+      "recurrence": null
+    },
+    {
+      "id": "7bc69dee05492f7d",
+      "resortId": "arapahoe-basin",
+      "title": "FDRD Ski With a Ranger Tours",
+      "description": "",
+      "start": "2027-02-18",
+      "end": "2027-02-18",
+      "days": [
+        "2027-02-18"
+      ],
+      "allDay": true,
+      "timeText": "",
+      "locationType": "on-mountain",
+      "venue": "",
+      "source": "resort",
+      "categories": [],
+      "url": "https://www.arapahoebasin.com/event/FDRD-Tour/6",
       "imageUrl": "",
       "recurrence": null
     },
@@ -1635,6 +1755,26 @@
       "recurrence": null
     },
     {
+      "id": "1d03d5b8bd0d73e8",
+      "resortId": "arapahoe-basin",
+      "title": "FDRD Ski With a Ranger Tours",
+      "description": "",
+      "start": "2027-02-25",
+      "end": "2027-02-25",
+      "days": [
+        "2027-02-25"
+      ],
+      "allDay": true,
+      "timeText": "",
+      "locationType": "on-mountain",
+      "venue": "",
+      "source": "resort",
+      "categories": [],
+      "url": "https://www.arapahoebasin.com/event/FDRD-Tour/7",
+      "imageUrl": "",
+      "recurrence": null
+    },
+    {
       "id": "8ff585ff12f406d9",
       "resortId": "arapahoe-basin",
       "title": "20th Annual Fire Hose Relay",
@@ -1672,6 +1812,26 @@
       "source": "resort",
       "categories": [],
       "url": "https://www.coppercolorado.com/events-activities/events-calendar/special-olympics-27/",
+      "imageUrl": "",
+      "recurrence": null
+    },
+    {
+      "id": "303025137d1ce270",
+      "resortId": "arapahoe-basin",
+      "title": "FDRD Ski With a Ranger Tours",
+      "description": "",
+      "start": "2027-03-04",
+      "end": "2027-03-04",
+      "days": [
+        "2027-03-04"
+      ],
+      "allDay": true,
+      "timeText": "",
+      "locationType": "on-mountain",
+      "venue": "",
+      "source": "resort",
+      "categories": [],
+      "url": "https://www.arapahoebasin.com/event/FDRD-Tour/8",
       "imageUrl": "",
       "recurrence": null
     },
@@ -1756,6 +1916,26 @@
       "recurrence": null
     },
     {
+      "id": "bc0642546116f129",
+      "resortId": "arapahoe-basin",
+      "title": "FDRD Ski With a Ranger Tours",
+      "description": "",
+      "start": "2027-03-11",
+      "end": "2027-03-11",
+      "days": [
+        "2027-03-11"
+      ],
+      "allDay": true,
+      "timeText": "",
+      "locationType": "on-mountain",
+      "venue": "",
+      "source": "resort",
+      "categories": [],
+      "url": "https://www.arapahoebasin.com/event/FDRD-Tour/9",
+      "imageUrl": "",
+      "recurrence": null
+    },
+    {
       "id": "a8957c4087611751",
       "resortId": "arapahoe-basin",
       "title": "6th Alley Dinner - Tequila Pairing",
@@ -1792,6 +1972,26 @@
       "source": "resort",
       "categories": [],
       "url": "https://www.coppercolorado.com/events-activities/events-calendar/red-bull-partyline/",
+      "imageUrl": "",
+      "recurrence": null
+    },
+    {
+      "id": "40fd94503ed79a08",
+      "resortId": "arapahoe-basin",
+      "title": "FDRD Ski With a Ranger Tours",
+      "description": "",
+      "start": "2027-03-18",
+      "end": "2027-03-18",
+      "days": [
+        "2027-03-18"
+      ],
+      "allDay": true,
+      "timeText": "",
+      "locationType": "on-mountain",
+      "venue": "",
+      "source": "resort",
+      "categories": [],
+      "url": "https://www.arapahoebasin.com/event/FDRD-Tour/10",
       "imageUrl": "",
       "recurrence": null
     },
@@ -1876,6 +2076,26 @@
       "recurrence": null
     },
     {
+      "id": "a7ae7f1aa8fcfe2d",
+      "resortId": "arapahoe-basin",
+      "title": "FDRD Ski With a Ranger Tours",
+      "description": "",
+      "start": "2027-03-25",
+      "end": "2027-03-25",
+      "days": [
+        "2027-03-25"
+      ],
+      "allDay": true,
+      "timeText": "",
+      "locationType": "on-mountain",
+      "venue": "",
+      "source": "resort",
+      "categories": [],
+      "url": "https://www.arapahoebasin.com/event/FDRD-Tour/11",
+      "imageUrl": "",
+      "recurrence": null
+    },
+    {
       "id": "a09b47dcab87f49f",
       "resortId": "arapahoe-basin",
       "title": "Easter at Arapahoe Basin",
@@ -1892,6 +2112,26 @@
       "source": "resort",
       "categories": [],
       "url": "https://www.arapahoebasin.com/event/easter-at-arapahoe-basin/",
+      "imageUrl": "",
+      "recurrence": null
+    },
+    {
+      "id": "04fc1d4aef905183",
+      "resortId": "arapahoe-basin",
+      "title": "FDRD Ski With a Ranger Tours",
+      "description": "",
+      "start": "2027-04-01",
+      "end": "2027-04-01",
+      "days": [
+        "2027-04-01"
+      ],
+      "allDay": true,
+      "timeText": "",
+      "locationType": "on-mountain",
+      "venue": "",
+      "source": "resort",
+      "categories": [],
+      "url": "https://www.arapahoebasin.com/event/FDRD-Tour/12",
       "imageUrl": "",
       "recurrence": null
     },
@@ -1932,6 +2172,26 @@
       "source": "resort",
       "categories": [],
       "url": "https://www.arapahoebasin.com/event/38-enduro--aprs-party/",
+      "imageUrl": "",
+      "recurrence": null
+    },
+    {
+      "id": "b7a0b2399c044906",
+      "resortId": "arapahoe-basin",
+      "title": "FDRD Ski With a Ranger Tours",
+      "description": "",
+      "start": "2027-04-08",
+      "end": "2027-04-08",
+      "days": [
+        "2027-04-08"
+      ],
+      "allDay": true,
+      "timeText": "",
+      "locationType": "on-mountain",
+      "venue": "",
+      "source": "resort",
+      "categories": [],
+      "url": "https://www.arapahoebasin.com/event/FDRD-Tour/13",
       "imageUrl": "",
       "recurrence": null
     },
@@ -1992,6 +2252,26 @@
       "source": "resort",
       "categories": [],
       "url": "https://www.coppercolorado.com/events-activities/events-calendar/uphill-race-series-april/",
+      "imageUrl": "",
+      "recurrence": null
+    },
+    {
+      "id": "a1b2617d192d9a1d",
+      "resortId": "arapahoe-basin",
+      "title": "FDRD Ski With a Ranger Tours",
+      "description": "",
+      "start": "2027-04-15",
+      "end": "2027-04-15",
+      "days": [
+        "2027-04-15"
+      ],
+      "allDay": true,
+      "timeText": "",
+      "locationType": "on-mountain",
+      "venue": "",
+      "source": "resort",
+      "categories": [],
+      "url": "https://www.arapahoebasin.com/event/FDRD-Tour/14",
       "imageUrl": "",
       "recurrence": null
     },
