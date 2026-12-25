@@ -1,55 +1,15 @@
 {
   "resort": "eldora",
   "name": "Eldora",
-  "updatedAt": "2026-12-24T16:30:20.708Z",
+  "updatedAt": "2026-12-25T16:35:51.835Z",
   "status": "ok",
-  "lastGoodAt": "2026-12-24T16:30:20.708Z",
+  "lastGoodAt": "2026-12-25T16:35:51.835Z",
   "lastError": null,
   "ops": {
     "openingDay": null,
     "closingDay": null
   },
   "events": [
-    {
-      "id": "8394bee37c58c487",
-      "resortId": "eldora",
-      "title": "Eldora Coworking Collective",
-      "description": "Ski/ride and work from the mountain",
-      "start": "2026-12-17",
-      "end": "2026-12-17",
-      "days": [
-        "2026-12-17"
-      ],
-      "allDay": true,
-      "timeText": "",
-      "locationType": "on-mountain",
-      "venue": "Eldora Mountain - West Wing",
-      "source": "resort",
-      "categories": [],
-      "url": "https://www.eldora.com/activities-amenities/events/all-events/work-from-eldora-121726/",
-      "imageUrl": "",
-      "recurrence": null
-    },
-    {
-      "id": "74a81594242a7640",
-      "resortId": "eldora",
-      "title": "Women in High Places Après Event",
-      "description": "Women's Happy Hour, Panel Discussion, and Ski Film Showing",
-      "start": "2026-12-17",
-      "end": "2026-12-17",
-      "days": [
-        "2026-12-17"
-      ],
-      "allDay": true,
-      "timeText": "",
-      "locationType": "on-mountain",
-      "venue": "Upstairs Indian Peaks Lodge",
-      "source": "resort",
-      "categories": [],
-      "url": "https://www.eldora.com/activities-amenities/events/all-events/womens-apres-121726/",
-      "imageUrl": "",
-      "recurrence": null
-    },
     {
       "id": "4652fd3bf9cdd60c",
       "resortId": "eldora",

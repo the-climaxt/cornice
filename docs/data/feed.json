@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-24T16:30:30.492Z",
-  "today": "2026-12-24",
+  "generatedAt": "2026-12-25T16:36:01.585Z",
+  "today": "2026-12-25",
   "resorts": [
     {
       "id": "winter-park",
@@ -19,7 +19,7 @@
         "closingDay": null
       },
       "status": "stale",
-      "updatedAt": "2026-12-24T16:30:17.314Z",
+      "updatedAt": "2026-12-25T16:35:47.279Z",
       "lastGoodAt": "2026-08-09T04:55:44.126Z",
       "eventCount": 25
     },
@@ -40,8 +40,8 @@
         "closingDay": null
       },
       "status": "ok",
-      "updatedAt": "2026-12-24T16:30:17.857Z",
-      "lastGoodAt": "2026-12-24T16:30:17.857Z",
+      "updatedAt": "2026-12-25T16:35:47.673Z",
+      "lastGoodAt": "2026-12-25T16:35:47.673Z",
       "eventCount": 36
     },
     {
@@ -61,7 +61,7 @@
         "closingDay": null
       },
       "status": "stale",
-      "updatedAt": "2026-12-24T16:30:20.401Z",
+      "updatedAt": "2026-12-25T16:35:51.244Z",
       "lastGoodAt": "2026-12-22T16:47:25.767Z",
       "eventCount": 43
     },
@@ -82,9 +82,9 @@
         "closingDay": null
       },
       "status": "ok",
-      "updatedAt": "2026-12-24T16:30:20.708Z",
-      "lastGoodAt": "2026-12-24T16:30:20.708Z",
-      "eventCount": 10
+      "updatedAt": "2026-12-25T16:35:51.835Z",
+      "lastGoodAt": "2026-12-25T16:35:51.835Z",
+      "eventCount": 8
     },
     {
       "id": "steamboat",
@@ -103,7 +103,7 @@
         "closingDay": null
       },
       "status": "pending",
-      "updatedAt": "2026-12-24T16:30:30.491Z",
+      "updatedAt": "2026-12-25T16:36:01.584Z",
       "lastGoodAt": null,
       "eventCount": 0
     }
@@ -679,7 +679,6 @@
       "start": "2026-12-17",
       "end": "2026-12-20",
       "days": [
-        "2026-12-17",
         "2026-12-18",
         "2026-12-19",
         "2026-12-20"
@@ -691,46 +690,6 @@
       "source": "resort",
       "categories": [],
       "url": "https://www.coppercolorado.com/events-activities/events-calendar/grand-prix/",
-      "imageUrl": "",
-      "recurrence": null
-    },
-    {
-      "id": "8394bee37c58c487",
-      "resortId": "eldora",
-      "title": "Eldora Coworking Collective",
-      "description": "Ski/ride and work from the mountain",
-      "start": "2026-12-17",
-      "end": "2026-12-17",
-      "days": [
-        "2026-12-17"
-      ],
-      "allDay": true,
-      "timeText": "",
-      "locationType": "on-mountain",
-      "venue": "Eldora Mountain - West Wing",
-      "source": "resort",
-      "categories": [],
-      "url": "https://www.eldora.com/activities-amenities/events/all-events/work-from-eldora-121726/",
-      "imageUrl": "",
-      "recurrence": null
-    },
-    {
-      "id": "74a81594242a7640",
-      "resortId": "eldora",
-      "title": "Women in High Places Après Event",
-      "description": "Women's Happy Hour, Panel Discussion, and Ski Film Showing",
-      "start": "2026-12-17",
-      "end": "2026-12-17",
-      "days": [
-        "2026-12-17"
-      ],
-      "allDay": true,
-      "timeText": "",
-      "locationType": "on-mountain",
-      "venue": "Upstairs Indian Peaks Lodge",
-      "source": "resort",
-      "categories": [],
-      "url": "https://www.eldora.com/activities-amenities/events/all-events/womens-apres-121726/",
       "imageUrl": "",
       "recurrence": null
     },
