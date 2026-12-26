@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-25T16:36:01.585Z",
-  "today": "2026-12-25",
+  "generatedAt": "2026-12-26T15:42:11.301Z",
+  "today": "2026-12-26",
   "resorts": [
     {
       "id": "winter-park",
@@ -19,7 +19,7 @@
         "closingDay": null
       },
       "status": "stale",
-      "updatedAt": "2026-12-25T16:35:47.279Z",
+      "updatedAt": "2026-12-26T15:41:58.381Z",
       "lastGoodAt": "2026-08-09T04:55:44.126Z",
       "eventCount": 25
     },
@@ -40,8 +40,8 @@
         "closingDay": null
       },
       "status": "ok",
-      "updatedAt": "2026-12-25T16:35:47.673Z",
-      "lastGoodAt": "2026-12-25T16:35:47.673Z",
+      "updatedAt": "2026-12-26T15:41:59.514Z",
+      "lastGoodAt": "2026-12-26T15:41:59.514Z",
       "eventCount": 36
     },
     {
@@ -61,7 +61,7 @@
         "closingDay": null
       },
       "status": "stale",
-      "updatedAt": "2026-12-25T16:35:51.244Z",
+      "updatedAt": "2026-12-26T15:42:02.227Z",
       "lastGoodAt": "2026-12-22T16:47:25.767Z",
       "eventCount": 43
     },
@@ -82,8 +82,8 @@
         "closingDay": null
       },
       "status": "ok",
-      "updatedAt": "2026-12-25T16:35:51.835Z",
-      "lastGoodAt": "2026-12-25T16:35:51.835Z",
+      "updatedAt": "2026-12-26T15:42:02.701Z",
+      "lastGoodAt": "2026-12-26T15:42:02.701Z",
       "eventCount": 8
     },
     {
@@ -103,7 +103,7 @@
         "closingDay": null
       },
       "status": "pending",
-      "updatedAt": "2026-12-25T16:36:01.584Z",
+      "updatedAt": "2026-12-26T15:42:11.300Z",
       "lastGoodAt": null,
       "eventCount": 0
     }
@@ -672,28 +672,6 @@
       "recurrence": "Special Event"
     },
     {
-      "id": "9c6ef91bba76c55f",
-      "resortId": "copper",
-      "title": "Toyota U.S. Grand Prix",
-      "description": "The world's best athletes debut their latest tricks at the first North American halfpipe event of the season.",
-      "start": "2026-12-17",
-      "end": "2026-12-20",
-      "days": [
-        "2026-12-18",
-        "2026-12-19",
-        "2026-12-20"
-      ],
-      "allDay": true,
-      "timeText": "",
-      "locationType": "on-mountain",
-      "venue": "Copper Mountain",
-      "source": "resort",
-      "categories": [],
-      "url": "https://www.coppercolorado.com/events-activities/events-calendar/grand-prix/",
-      "imageUrl": "",
-      "recurrence": null
-    },
-    {
       "id": "e5dc9b25e6b1b99e",
       "resortId": "copper",
       "title": "Mug Club at JJ's presented by Play Forever Foundation and Odell Brewing Co.",
@@ -710,6 +688,27 @@
       "source": "resort",
       "categories": [],
       "url": "https://www.coppercolorado.com/events-activities/events-calendar/jjs-mug-club/",
+      "imageUrl": "",
+      "recurrence": null
+    },
+    {
+      "id": "9c6ef91bba76c55f",
+      "resortId": "copper",
+      "title": "Toyota U.S. Grand Prix",
+      "description": "The world's best athletes debut their latest tricks at the first North American halfpipe event of the season.",
+      "start": "2026-12-17",
+      "end": "2026-12-20",
+      "days": [
+        "2026-12-19",
+        "2026-12-20"
+      ],
+      "allDay": true,
+      "timeText": "",
+      "locationType": "on-mountain",
+      "venue": "Copper Mountain",
+      "source": "resort",
+      "categories": [],
+      "url": "https://www.coppercolorado.com/events-activities/events-calendar/grand-prix/",
       "imageUrl": "",
       "recurrence": null
     },
