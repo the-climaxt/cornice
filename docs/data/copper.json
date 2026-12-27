@@ -1,35 +1,15 @@
 {
   "resort": "copper",
   "name": "Copper Mountain",
-  "updatedAt": "2026-12-26T15:41:59.514Z",
+  "updatedAt": "2026-12-27T16:11:05.142Z",
   "status": "ok",
-  "lastGoodAt": "2026-12-26T15:41:59.514Z",
+  "lastGoodAt": "2026-12-27T16:11:05.142Z",
   "lastError": null,
   "ops": {
     "openingDay": null,
     "closingDay": null
   },
   "events": [
-    {
-      "id": "e5dc9b25e6b1b99e",
-      "resortId": "copper",
-      "title": "Mug Club at JJ's presented by Play Forever Foundation and Odell Brewing Co.",
-      "description": "25oz. tankard, first beer free and $1 off drafts at JJ's all season.",
-      "start": "2026-12-19",
-      "end": "2026-12-19",
-      "days": [
-        "2026-12-19"
-      ],
-      "allDay": false,
-      "timeText": "3 - 5 PM",
-      "locationType": "on-mountain",
-      "venue": "JJ's Rocky Mountain Tavern",
-      "source": "resort",
-      "categories": [],
-      "url": "https://www.coppercolorado.com/events-activities/events-calendar/jjs-mug-club/",
-      "imageUrl": "",
-      "recurrence": null
-    },
     {
       "id": "9c6ef91bba76c55f",
       "resortId": "copper",
@@ -38,7 +18,6 @@
       "start": "2026-12-17",
       "end": "2026-12-20",
       "days": [
-        "2026-12-19",
         "2026-12-20"
       ],
       "allDay": true,

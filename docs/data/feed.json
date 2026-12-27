@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-26T15:42:11.301Z",
-  "today": "2026-12-26",
+  "generatedAt": "2026-12-27T16:11:26.472Z",
+  "today": "2026-12-27",
   "resorts": [
     {
       "id": "winter-park",
@@ -19,7 +19,7 @@
         "closingDay": null
       },
       "status": "stale",
-      "updatedAt": "2026-12-26T15:41:58.381Z",
+      "updatedAt": "2026-12-27T16:11:04.457Z",
       "lastGoodAt": "2026-08-09T04:55:44.126Z",
       "eventCount": 25
     },
@@ -40,9 +40,9 @@
         "closingDay": null
       },
       "status": "ok",
-      "updatedAt": "2026-12-26T15:41:59.514Z",
-      "lastGoodAt": "2026-12-26T15:41:59.514Z",
-      "eventCount": 36
+      "updatedAt": "2026-12-27T16:11:05.142Z",
+      "lastGoodAt": "2026-12-27T16:11:05.142Z",
+      "eventCount": 35
     },
     {
       "id": "arapahoe-basin",
@@ -61,7 +61,7 @@
         "closingDay": null
       },
       "status": "stale",
-      "updatedAt": "2026-12-26T15:42:02.227Z",
+      "updatedAt": "2026-12-27T16:11:10.125Z",
       "lastGoodAt": "2026-12-22T16:47:25.767Z",
       "eventCount": 43
     },
@@ -82,8 +82,8 @@
         "closingDay": null
       },
       "status": "ok",
-      "updatedAt": "2026-12-26T15:42:02.701Z",
-      "lastGoodAt": "2026-12-26T15:42:02.701Z",
+      "updatedAt": "2026-12-27T16:11:10.637Z",
+      "lastGoodAt": "2026-12-27T16:11:10.637Z",
       "eventCount": 8
     },
     {
@@ -103,7 +103,7 @@
         "closingDay": null
       },
       "status": "pending",
-      "updatedAt": "2026-12-26T15:42:11.300Z",
+      "updatedAt": "2026-12-27T16:11:26.469Z",
       "lastGoodAt": null,
       "eventCount": 0
     }
@@ -672,26 +672,6 @@
       "recurrence": "Special Event"
     },
     {
-      "id": "e5dc9b25e6b1b99e",
-      "resortId": "copper",
-      "title": "Mug Club at JJ's presented by Play Forever Foundation and Odell Brewing Co.",
-      "description": "25oz. tankard, first beer free and $1 off drafts at JJ's all season.",
-      "start": "2026-12-19",
-      "end": "2026-12-19",
-      "days": [
-        "2026-12-19"
-      ],
-      "allDay": false,
-      "timeText": "3 - 5 PM",
-      "locationType": "on-mountain",
-      "venue": "JJ's Rocky Mountain Tavern",
-      "source": "resort",
-      "categories": [],
-      "url": "https://www.coppercolorado.com/events-activities/events-calendar/jjs-mug-club/",
-      "imageUrl": "",
-      "recurrence": null
-    },
-    {
       "id": "9c6ef91bba76c55f",
       "resortId": "copper",
       "title": "Toyota U.S. Grand Prix",
@@ -699,7 +679,6 @@
       "start": "2026-12-17",
       "end": "2026-12-20",
       "days": [
-        "2026-12-19",
         "2026-12-20"
       ],
       "allDay": true,
@@ -720,7 +699,6 @@
       "start": "2026-12-19",
       "end": "2026-12-20",
       "days": [
-        "2026-12-19",
         "2026-12-20"
       ],
       "allDay": true,
