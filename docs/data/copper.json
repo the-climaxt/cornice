@@ -1,35 +1,15 @@
 {
   "resort": "copper",
   "name": "Copper Mountain",
-  "updatedAt": "2026-12-27T16:11:05.142Z",
+  "updatedAt": "2026-12-28T20:01:19.780Z",
   "status": "ok",
-  "lastGoodAt": "2026-12-27T16:11:05.142Z",
+  "lastGoodAt": "2026-12-28T20:01:19.780Z",
   "lastError": null,
   "ops": {
     "openingDay": null,
     "closingDay": null
   },
   "events": [
-    {
-      "id": "9c6ef91bba76c55f",
-      "resortId": "copper",
-      "title": "Toyota U.S. Grand Prix",
-      "description": "The world's best athletes debut their latest tricks at the first North American halfpipe event of the season.",
-      "start": "2026-12-17",
-      "end": "2026-12-20",
-      "days": [
-        "2026-12-20"
-      ],
-      "allDay": true,
-      "timeText": "",
-      "locationType": "on-mountain",
-      "venue": "Copper Mountain",
-      "source": "resort",
-      "categories": [],
-      "url": "https://www.coppercolorado.com/events-activities/events-calendar/grand-prix/",
-      "imageUrl": "",
-      "recurrence": null
-    },
     {
       "id": "40c4767f46a99117",
       "resortId": "copper",
