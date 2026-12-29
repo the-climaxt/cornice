@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-28T20:01:34.925Z",
-  "today": "2026-12-28",
+  "generatedAt": "2026-12-29T17:16:44.750Z",
+  "today": "2026-12-29",
   "resorts": [
     {
       "id": "winter-park",
@@ -19,7 +19,7 @@
         "closingDay": null
       },
       "status": "stale",
-      "updatedAt": "2026-12-28T20:01:19.070Z",
+      "updatedAt": "2026-12-29T17:16:22.117Z",
       "lastGoodAt": "2026-08-09T04:55:44.126Z",
       "eventCount": 25
     },
@@ -40,8 +40,8 @@
         "closingDay": null
       },
       "status": "ok",
-      "updatedAt": "2026-12-28T20:01:19.780Z",
-      "lastGoodAt": "2026-12-28T20:01:19.780Z",
+      "updatedAt": "2026-12-29T17:16:23.211Z",
+      "lastGoodAt": "2026-12-29T17:16:23.211Z",
       "eventCount": 34
     },
     {
@@ -61,7 +61,7 @@
         "closingDay": null
       },
       "status": "stale",
-      "updatedAt": "2026-12-28T20:01:23.226Z",
+      "updatedAt": "2026-12-29T17:16:27.345Z",
       "lastGoodAt": "2026-12-22T16:47:25.767Z",
       "eventCount": 43
     },
@@ -82,8 +82,8 @@
         "closingDay": null
       },
       "status": "ok",
-      "updatedAt": "2026-12-28T20:01:23.522Z",
-      "lastGoodAt": "2026-12-28T20:01:23.522Z",
+      "updatedAt": "2026-12-29T17:16:28.146Z",
+      "lastGoodAt": "2026-12-29T17:16:28.146Z",
       "eventCount": 6
     },
     {
@@ -103,7 +103,7 @@
         "closingDay": null
       },
       "status": "pending",
-      "updatedAt": "2026-12-28T20:01:34.923Z",
+      "updatedAt": "2026-12-29T17:16:44.749Z",
       "lastGoodAt": null,
       "eventCount": 0
     }
