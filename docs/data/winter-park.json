@@ -1,10 +1,10 @@
 {
   "resort": "winter-park",
   "name": "Winter Park",
-  "updatedAt": "2026-12-29T17:16:22.117Z",
+  "updatedAt": "2026-12-30T17:00:16.673Z",
   "status": "stale",
   "lastGoodAt": "2026-08-09T04:55:44.126Z",
-  "lastError": "bot-protection challenge returned instead of page content (587397 bytes) — needs a real browser",
+  "lastError": "bot-protection challenge returned instead of page content (584263 bytes) — needs a real browser",
   "ops": {
     "openingDay": null,
     "closingDay": null
