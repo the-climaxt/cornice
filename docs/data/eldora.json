@@ -1,15 +1,35 @@
 {
   "resort": "eldora",
   "name": "Eldora",
-  "updatedAt": "2026-12-31T17:12:57.113Z",
+  "updatedAt": "2027-01-01T17:25:44.545Z",
   "status": "ok",
-  "lastGoodAt": "2026-12-31T17:12:57.113Z",
+  "lastGoodAt": "2027-01-01T17:25:44.545Z",
   "lastError": null,
   "ops": {
     "openingDay": null,
     "closingDay": null
   },
   "events": [
+    {
+      "id": "e35eb333c4d8b815",
+      "resortId": "eldora",
+      "title": "Ski with a Ranger",
+      "description": "Learn about local flora, fauna, and National Forest history!",
+      "start": "2027-01-02",
+      "end": "2027-01-02",
+      "days": [
+        "2027-01-02"
+      ],
+      "allDay": true,
+      "timeText": "",
+      "locationType": "on-mountain",
+      "venue": "Eldora",
+      "source": "resort",
+      "categories": [],
+      "url": "https://www.eldora.com/activities-amenities/events/all-events/ski-with-a-ranger-010227/",
+      "imageUrl": "",
+      "recurrence": null
+    },
     {
       "id": "6af89c36509e2813",
       "resortId": "eldora",
@@ -71,6 +91,26 @@
       "recurrence": null
     },
     {
+      "id": "6ac3f4896a1bd0af",
+      "resortId": "eldora",
+      "title": "Eldora Coworking Collective",
+      "description": "Ski/ride and work from the mountain",
+      "start": "2027-01-21",
+      "end": "2027-01-21",
+      "days": [
+        "2027-01-21"
+      ],
+      "allDay": true,
+      "timeText": "",
+      "locationType": "on-mountain",
+      "venue": "Eldora Mountain - West Wing",
+      "source": "resort",
+      "categories": [],
+      "url": "https://www.eldora.com/activities-amenities/events/all-events/work-from-eldora-012127/",
+      "imageUrl": "",
+      "recurrence": null
+    },
+    {
       "id": "8b704b6db98d2a01",
       "resortId": "eldora",
       "title": "Moonlight Tour & Dinner Series",
@@ -87,6 +127,26 @@
       "source": "resort",
       "categories": [],
       "url": "https://www.eldora.com/activities-amenities/events/all-events/moonlight-012227/",
+      "imageUrl": "",
+      "recurrence": null
+    },
+    {
+      "id": "4b49064538d386a4",
+      "resortId": "eldora",
+      "title": "Eldora Coworking Collective",
+      "description": "Ski/ride and work from the mountain",
+      "start": "2027-01-28",
+      "end": "2027-01-28",
+      "days": [
+        "2027-01-28"
+      ],
+      "allDay": true,
+      "timeText": "",
+      "locationType": "on-mountain",
+      "venue": "Eldora Mountain - West Wing",
+      "source": "resort",
+      "categories": [],
+      "url": "https://www.eldora.com/activities-amenities/events/all-events/work-from-eldora-012827/",
       "imageUrl": "",
       "recurrence": null
     },
@@ -111,6 +171,86 @@
       "recurrence": null
     },
     {
+      "id": "9066d0f23744100c",
+      "resortId": "eldora",
+      "title": "Morning Grind: Uphill Race Series",
+      "description": "Rise and Climb with Mammut & Eldora!",
+      "start": "2027-02-03",
+      "end": "2027-02-03",
+      "days": [
+        "2027-02-03"
+      ],
+      "allDay": true,
+      "timeText": "",
+      "locationType": "on-mountain",
+      "venue": "Eldora",
+      "source": "resort",
+      "categories": [],
+      "url": "https://www.eldora.com/activities-amenities/events/all-events/morning-grind-020327/",
+      "imageUrl": "",
+      "recurrence": null
+    },
+    {
+      "id": "1607bc411d29e907",
+      "resortId": "eldora",
+      "title": "Eldora Coworking Collective",
+      "description": "Ski/ride and work from the mountain",
+      "start": "2027-02-04",
+      "end": "2027-02-04",
+      "days": [
+        "2027-02-04"
+      ],
+      "allDay": true,
+      "timeText": "",
+      "locationType": "on-mountain",
+      "venue": "Eldora Mountain - West Wing",
+      "source": "resort",
+      "categories": [],
+      "url": "https://www.eldora.com/activities-amenities/events/all-events/work-from-eldora-020427/",
+      "imageUrl": "",
+      "recurrence": null
+    },
+    {
+      "id": "e76165392dbf8d92",
+      "resortId": "eldora",
+      "title": "Eldora Coworking Collective",
+      "description": "Ski/ride and work from the mountain",
+      "start": "2027-02-05",
+      "end": "2027-02-05",
+      "days": [
+        "2027-02-05"
+      ],
+      "allDay": true,
+      "timeText": "",
+      "locationType": "on-mountain",
+      "venue": "Eldora Mountain - West Wing",
+      "source": "resort",
+      "categories": [],
+      "url": "https://www.eldora.com/activities-amenities/events/all-events/work-from-eldora-020527/",
+      "imageUrl": "",
+      "recurrence": null
+    },
+    {
+      "id": "13dad4121f60c126",
+      "resortId": "eldora",
+      "title": "Morning Grind: Uphill Race Series",
+      "description": "Rise and Climb with Mammut & Eldora!",
+      "start": "2027-02-17",
+      "end": "2027-02-17",
+      "days": [
+        "2027-02-17"
+      ],
+      "allDay": true,
+      "timeText": "",
+      "locationType": "on-mountain",
+      "venue": "Eldora",
+      "source": "resort",
+      "categories": [],
+      "url": "https://www.eldora.com/activities-amenities/events/all-events/morning-grind-021727/",
+      "imageUrl": "",
+      "recurrence": null
+    },
+    {
       "id": "e8cc9f8ac7b8d789",
       "resortId": "eldora",
       "title": "Moonlight Tour & Dinner Series",
@@ -127,6 +267,26 @@
       "source": "resort",
       "categories": [],
       "url": "https://www.eldora.com/activities-amenities/events/all-events/moonlight-021927/",
+      "imageUrl": "",
+      "recurrence": null
+    },
+    {
+      "id": "03b0abe50c79c642",
+      "resortId": "eldora",
+      "title": "Morning Grind: Uphill Race Series",
+      "description": "Rise and Climb with Mammut & Eldora!",
+      "start": "2027-03-03",
+      "end": "2027-03-03",
+      "days": [
+        "2027-03-03"
+      ],
+      "allDay": true,
+      "timeText": "",
+      "locationType": "on-mountain",
+      "venue": "Eldora",
+      "source": "resort",
+      "categories": [],
+      "url": "https://www.eldora.com/activities-amenities/events/all-events/morning-grind-030327/",
       "imageUrl": "",
       "recurrence": null
     }

@@ -1,35 +1,15 @@
 {
   "resort": "copper",
   "name": "Copper Mountain",
-  "updatedAt": "2026-12-31T17:12:54.453Z",
+  "updatedAt": "2027-01-01T17:25:42.194Z",
   "status": "ok",
-  "lastGoodAt": "2026-12-31T17:12:54.453Z",
+  "lastGoodAt": "2027-01-01T17:25:42.194Z",
   "lastError": null,
   "ops": {
     "openingDay": null,
     "closingDay": null
   },
   "events": [
-    {
-      "id": "40c4767f46a99117",
-      "resortId": "copper",
-      "title": "Holiday Celebration",
-      "description": "Celebrate the holiday season with an on-mountain parade, DJ, fireworks and more.",
-      "start": "2026-12-24",
-      "end": "2026-12-24",
-      "days": [
-        "2026-12-24"
-      ],
-      "allDay": true,
-      "timeText": "",
-      "locationType": "on-mountain",
-      "venue": "Eagle's Landing",
-      "source": "resort",
-      "categories": [],
-      "url": "https://www.coppercolorado.com/events-activities/events-calendar/holiday-celebration/",
-      "imageUrl": "",
-      "recurrence": null
-    },
     {
       "id": "18be8c8bfdcf7cad",
       "resortId": "copper",
